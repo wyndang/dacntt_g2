@@ -1,0 +1,122 @@
+{
+  "A1": {
+    "Daily Life": [
+      {"question": "What do you usually do in the morning?", "options": ["I eat breakfast.", "I sleeping.", "I goes to work.", "I reading a book."], "correct_answer": "I eat breakfast.", "explanation": "Dùng thì hiện tại đơn (I eat) cho thói quen hàng ngày."},
+      {"question": "Where do you buy food?", "options": ["At the hospital", "At the supermarket", "At the library", "At the bank"], "correct_answer": "At the supermarket", "explanation": "Supermarket là siêu thị, nơi mua thức ăn."},
+      {"question": "What is the opposite of 'Cold'?", "options": ["Hot", "Big", "Sad", "Fast"], "correct_answer": "Hot", "explanation": "Opposite (trái nghĩa) của Cold (lạnh) là Hot (nóng)."},
+      {"question": "Which word is a color?", "options": ["Apple", "Blue", "Car", "Dog"], "correct_answer": "Blue", "explanation": "Blue là màu xanh dương."},
+      {"question": "I ___ a student.", "options": ["is", "am", "are", "be"], "correct_answer": "am", "explanation": "Động từ to be đi với 'I' là 'am'."}
+    ],
+    "Travel": [
+      {"question": "How do you travel to another country?", "options": ["By bicycle", "By airplane", "By walking", "By motorbike"], "correct_answer": "By airplane", "explanation": "Airplane (máy bay) là phương tiện phổ biến để đi ra nước ngoài."},
+      {"question": "Where do you sleep when you travel?", "options": ["In a hotel", "In a school", "In a restaurant", "In a park"], "correct_answer": "In a hotel", "explanation": "Hotel (khách sạn) là nơi lưu trú khi đi du lịch."},
+      {"question": "What do you need to pack clothes in?", "options": ["A bag", "A suitcase", "A box", "A cup"], "correct_answer": "A suitcase", "explanation": "Suitcase là vali đựng quần áo."},
+      {"question": "I want to ___ a ticket to Paris.", "options": ["buy", "sell", "drink", "eat"], "correct_answer": "buy", "explanation": "Buy a ticket: mua vé."},
+      {"question": "Where do you catch a train?", "options": ["Airport", "Bus stop", "Train station", "Harbor"], "correct_answer": "Train station", "explanation": "Train station là nhà ga tàu hỏa."}
+    ],
+    "Family & Friends": [
+      {"question": "My mother's brother is my ___.", "options": ["uncle", "aunt", "grandfather", "cousin"], "correct_answer": "uncle", "explanation": "Uncle: chú, bác trai, cậu."},
+      {"question": "She has two ___.", "options": ["childs", "childrens", "children", "child"], "correct_answer": "children", "explanation": "Số nhiều bất quy tắc của child là children."},
+      {"question": "My sister is very ___. She loves talking to people.", "options": ["tall", "quiet", "friendly", "angry"], "correct_answer": "friendly", "explanation": "Friendly: thân thiện, hòa đồng."},
+      {"question": "He is my best ___.", "options": ["friend", "enemy", "teacher", "doctor"], "correct_answer": "friend", "explanation": "Best friend: bạn thân nhất."},
+      {"question": "Are they your parents? - Yes, ___ are.", "options": ["we", "they", "you", "he"], "correct_answer": "they", "explanation": "Đại từ nhân xưng thay thế cho 'your parents' (số nhiều) là 'they'."}
+    ],
+    "Food & Drinks": [
+      {"question": "I am very ___. I want to eat a pizza.", "options": ["thirsty", "tired", "hungry", "happy"], "correct_answer": "hungry", "explanation": "Hungry: đói bụng."},
+      {"question": "What do you drink in the morning?", "options": ["Bread", "Coffee", "Apple", "Rice"], "correct_answer": "Coffee", "explanation": "Coffee (cà phê) là đồ uống."},
+      {"question": "An ___ a day keeps the doctor away.", "options": ["apple", "egg", "orange", "onion"], "correct_answer": "apple", "explanation": "Thành ngữ: An apple a day keeps the doctor away."},
+      {"question": "Can I have a glass of ___, please?", "options": ["water", "chicken", "salad", "cake"], "correct_answer": "water", "explanation": "A glass of water: một ly nước."},
+      {"question": "My mother usually ___ dinner at 7 PM.", "options": ["cooks", "cooking", "cook", "cooked"], "correct_answer": "cooks", "explanation": "Ngôi thứ 3 số ít thì hiện tại đơn: thêm 's' vào động từ (cooks)."}
+    ]
+  },
+  "A2": {
+    "Work & Study": [
+      {"question": "What time do you usually finish work?", "options": ["At 5 PM", "In 5 PM", "On 5 PM", "For 5 PM"], "correct_answer": "At 5 PM", "explanation": "Dùng giới từ 'At' trước giờ cụ thể."},
+      {"question": "I have a ___ tomorrow with my boss.", "options": ["meeting", "party", "holiday", "sleep"], "correct_answer": "meeting", "explanation": "Meeting là cuộc họp."},
+      {"question": "Can you ___ this document to me?", "options": ["email", "call", "talk", "speak"], "correct_answer": "email", "explanation": "Email có thể dùng như một động từ (gửi email)."},
+      {"question": "She is studying hard ___ pass the exam.", "options": ["for", "to", "because", "so"], "correct_answer": "to", "explanation": "Dùng 'to + V' (to pass) để chỉ mục đích."},
+      {"question": "My computer is broken. I need to ___ it.", "options": ["break", "fix", "sell", "buy"], "correct_answer": "fix", "explanation": "Fix: sửa chữa."}
+    ],
+    "Travel": [
+      {"question": "Did you ___ your trip to Japan?", "options": ["enjoy", "enjoys", "enjoyed", "enjoying"], "correct_answer": "enjoy", "explanation": "Trong câu hỏi thì quá khứ đơn có 'Did', động từ chính phải giữ nguyên mẫu."},
+      {"question": "We need to ___ our hotel in advance.", "options": ["book", "read", "stay", "buy"], "correct_answer": "book", "explanation": "Book a hotel: Đặt phòng khách sạn."},
+      {"question": "The flight was delayed ___ bad weather.", "options": ["because", "because of", "so", "but"], "correct_answer": "because of", "explanation": "'Because of' đi với cụm danh từ (bad weather)."},
+      {"question": "Don't forget your ___ when traveling abroad.", "options": ["passport", "notebook", "pillow", "television"], "correct_answer": "passport", "explanation": "Passport: Hộ chiếu, bắt buộc khi ra nước ngoài."},
+      {"question": "I would like a window ___, please.", "options": ["chair", "seat", "table", "bed"], "correct_answer": "seat", "explanation": "Window seat: Ghế sát cửa sổ (trên máy bay/tàu)."}
+    ],
+    "Hobbies & Leisure": [
+      {"question": "In my free ___, I love reading books.", "options": ["time", "day", "hour", "week"], "correct_answer": "time", "explanation": "Free time: thời gian rảnh rỗi."},
+      {"question": "My brother plays the ___ in a rock band.", "options": ["football", "chess", "guitar", "book"], "correct_answer": "guitar", "explanation": "Play the + nhạc cụ (guitar)."},
+      {"question": "Do you want to ___ fishing this weekend?", "options": ["play", "do", "make", "go"], "correct_answer": "go", "explanation": "Go + V-ing: dùng cho các hoạt động thể thao/giải trí ngoài trời (go fishing)."},
+      {"question": "She likes ___ stamps from different countries.", "options": ["collecting", "collect", "collected", "collects"], "correct_answer": "collecting", "explanation": "Sau 'like' là V-ing (collecting)."},
+      {"question": "What is your favorite ___? - I love swimming.", "options": ["food", "subject", "sport", "animal"], "correct_answer": "sport", "explanation": "Swimming (bơi lội) là một môn thể thao (sport)."}
+    ],
+    "Shopping": [
+      {"question": "This jacket is too ___. I don't have enough money.", "options": ["cheap", "expensive", "big", "beautiful"], "correct_answer": "expensive", "explanation": "Expensive: đắt tiền."},
+      {"question": "Can I ___ this shirt on?", "options": ["try", "wear", "put", "take"], "correct_answer": "try", "explanation": "Try on: mặc thử (quần áo)."},
+      {"question": "Here is your change and your ___.", "options": ["ticket", "paper", "receipt", "note"], "correct_answer": "receipt", "explanation": "Receipt: biên lai, hóa đơn mua hàng."},
+      {"question": "Do you have this in a smaller ___?", "options": ["color", "price", "size", "weight"], "correct_answer": "size", "explanation": "Size: kích cỡ (quần áo, giày dép)."},
+      {"question": "Is there any ___ on this TV? - Yes, it's 20% off.", "options": ["discount", "money", "cash", "coin"], "correct_answer": "discount", "explanation": "Discount: sự giảm giá."}
+    ]
+  },
+  "B1": {
+    "Technology": [
+      {"question": "Could you please ___ the Wi-Fi password?", "options": ["say", "tell", "speak", "talk"], "correct_answer": "tell", "explanation": "Tell đi kèm với tân ngữ trực tiếp hoặc thông tin (tell the password)."},
+      {"question": "Make sure to ___ your files before updating the computer.", "options": ["delete", "backup", "download", "install"], "correct_answer": "backup", "explanation": "Backup: Sao lưu dữ liệu."},
+      {"question": "This app allows you to ___ messages for free.", "options": ["send", "sending", "sent", "sends"], "correct_answer": "send", "explanation": "Allow someone TO DO / Allow DOING, nhưng ở đây là cấu trúc 'Allows you to send'."},
+      {"question": "The new smartphone has a better battery ___.", "options": ["life", "time", "hour", "day"], "correct_answer": "life", "explanation": "Battery life: Thời lượng pin."},
+      {"question": "You should ___ the software to fix the bug.", "options": ["update", "upgrade", "upload", "unload"], "correct_answer": "update", "explanation": "Update software: Cập nhật phần mềm."}
+    ],
+    "Emotions & States": [
+      {"question": "He felt absolutely ___ when he won the lottery.", "options": ["sad", "thrilled", "boring", "angry"], "correct_answer": "thrilled", "explanation": "Thrilled = extremely happy/excited."},
+      {"question": "I am so ___ of this rainy weather.", "options": ["tired", "tiring", "tire", "tires"], "correct_answer": "tired", "explanation": "Tired of something: Cảm thấy chán ngán việc gì đó."},
+      {"question": "She was deeply ___ by his rude comments.", "options": ["offended", "pleased", "happy", "excited"], "correct_answer": "offended", "explanation": "Offended: Bị xúc phạm, tổn thương."},
+      {"question": "It's completely ___ to feel anxious before a big test.", "options": ["normal", "weird", "strange", "crazy"], "correct_answer": "normal", "explanation": "Normal: Bình thường."},
+      {"question": "He is very ___ about his upcoming promotion.", "options": ["optimistic", "pessimistic", "sad", "angry"], "correct_answer": "optimistic", "explanation": "Optimistic: Lạc quan."}
+    ],
+    "Health & Fitness": [
+      {"question": "The doctor gave me a ___ for some antibiotics.", "options": ["receipt", "prescription", "paper", "note"], "correct_answer": "prescription", "explanation": "Prescription: Đơn thuốc."},
+      {"question": "It took her two weeks to fully ___ from the flu.", "options": ["recover", "heal", "cure", "treat"], "correct_answer": "recover", "explanation": "Recover from: Hồi phục từ (căn bệnh)."},
+      {"question": "I have a terrible sore ___ and a cough.", "options": ["eye", "throat", "knee", "back"], "correct_answer": "throat", "explanation": "Sore throat: Đau họng."},
+      {"question": "To stay healthy, you should maintain a balanced ___.", "options": ["meal", "food", "diet", "dish"], "correct_answer": "diet", "explanation": "A balanced diet: Chế độ ăn uống cân bằng."},
+      {"question": "He goes to the gym to ___ out three times a week.", "options": ["make", "work", "do", "play"], "correct_answer": "work", "explanation": "Work out: Tập thể dục, tập thể hình."}
+    ],
+    "Environment": [
+      {"question": "Air ___ is a major problem in many big cities.", "options": ["pollution", "pollute", "polluted", "polluting"], "correct_answer": "pollution", "explanation": "Air pollution: Ô nhiễm không khí (Danh từ)."},
+      {"question": "We must take action to combat climate ___.", "options": ["change", "shift", "difference", "weather"], "correct_answer": "change", "explanation": "Climate change: Biến đổi khí hậu."},
+      {"question": "Please remember to ___ your plastic bottles.", "options": ["reduce", "recycle", "reuse", "remove"], "correct_answer": "recycle", "explanation": "Recycle: Tái chế."},
+      {"question": "The government is trying to ___ endangered species.", "options": ["destroy", "protect", "hunt", "ignore"], "correct_answer": "protect", "explanation": "Protect: Bảo vệ (các loài có nguy cơ tuyệt chủng)."},
+      {"question": "Solar and wind are sources of renewable ___.", "options": ["power", "fuel", "gas", "energy"], "correct_answer": "energy", "explanation": "Renewable energy: Năng lượng tái tạo."}
+    ]
+  },
+  "B2": {
+    "Arts & Entertainment": [
+      {"question": "The film’s plot was so ___ that I couldn't predict the ending.", "options": ["intricate", "obvious", "simple", "boring"], "correct_answer": "intricate", "explanation": "Intricate: Phức tạp, nhiều chi tiết đan xen."},
+      {"question": "The exhibition features a diverse ___ of contemporary artworks.", "options": ["array", "amount", "deal", "number"], "correct_answer": "array", "explanation": "A diverse array of: Một loạt các (đa dạng)."},
+      {"question": "His performance captivated the audience from start to ___.", "options": ["finish", "end", "stop", "close"], "correct_answer": "finish", "explanation": "Cụm từ cố định: From start to finish."},
+      {"question": "The novel has received widespread critical ___.", "options": ["acclaim", "criticism", "hate", "ignore"], "correct_answer": "acclaim", "explanation": "Critical acclaim: Sự khen ngợi từ giới phê bình."},
+      {"question": "She has a distinct ___ for creating memorable melodies.", "options": ["knack", "flaw", "mistake", "error"], "correct_answer": "knack", "explanation": "Have a knack for: Có năng khiếu/tài năng về việc gì."}
+    ],
+    "Education & Career": [
+      {"question": "The university is updating its ___ to include more practical skills.", "options": ["curriculum", "schedule", "timetable", "brochure"], "correct_answer": "curriculum", "explanation": "Curriculum: Chương trình giảng dạy."},
+      {"question": "He decided to ___ a career in medicine after volunteering at the hospital.", "options": ["chase", "pursue", "follow", "seek"], "correct_answer": "pursue", "explanation": "Pursue a career: Theo đuổi một sự nghiệp."},
+      {"question": "After she ___, she hopes to find a job in marketing.", "options": ["graduates", "graduating", "graduated", "graduate"], "correct_answer": "graduates", "explanation": "Mệnh đề trạng ngữ chỉ thời gian (After) dùng hiện tại đơn để nói về tương lai."},
+      {"question": "The successful ___ will possess strong leadership skills.", "options": ["employee", "employer", "candidate", "interviewer"], "correct_answer": "candidate", "explanation": "Candidate: Ứng viên (cho công việc)."},
+      {"question": "Doing an ___ is a great way to gain industry experience.", "options": ["internship", "interview", "application", "assignment"], "correct_answer": "internship", "explanation": "Internship: Kỳ thực tập."}
+    ],
+    "Science & Nature": [
+      {"question": "Scientists have made a major ___ in the treatment of cancer.", "options": ["breakdown", "breakthrough", "breakout", "breakup"], "correct_answer": "breakthrough", "explanation": "Breakthrough: Bước đột phá, phát minh quan trọng."},
+      {"question": "The Amazon rainforest is home to thousands of unique plant ___.", "options": ["types", "kinds", "species", "brands"], "correct_answer": "species", "explanation": "Species: Loài (sinh học)."},
+      {"question": "Researchers will ___ an experiment to test the new theory.", "options": ["make", "conduct", "build", "create"], "correct_answer": "conduct", "explanation": "Conduct an experiment: Tiến hành một thí nghiệm."},
+      {"question": "The delicate balance of the ___ can be easily disrupted by pollution.", "options": ["economy", "ecosystem", "society", "community"], "correct_answer": "ecosystem", "explanation": "Ecosystem: Hệ sinh thái."},
+      {"question": "Isaac Newton is famous for discovering the law of ___.", "options": ["relativity", "evolution", "gravity", "motion"], "correct_answer": "gravity", "explanation": "Gravity: Trọng lực."}
+    ],
+    "Society & Culture": [
+      {"question": "The city has a rich cultural ___, evident in its historic buildings.", "options": ["heritage", "money", "future", "nature"], "correct_answer": "heritage", "explanation": "Cultural heritage: Di sản văn hóa."},
+      {"question": "It is important to bridge the gap between different ___ in society.", "options": ["generations", "ages", "years", "times"], "correct_answer": "generations", "explanation": "Generations: Các thế hệ."},
+      {"question": "The government has implemented new policies to tackle social ___.", "options": ["equality", "inequality", "fairness", "justice"], "correct_answer": "inequality", "explanation": "Social inequality: Bất bình đẳng xã hội."},
+      {"question": "Many local customs and ___ are fading away due to globalization.", "options": ["traditions", "habits", "rules", "laws"], "correct_answer": "traditions", "explanation": "Traditions: Truyền thống."},
+      {"question": "A society must ensure that all its citizens have ___ to basic healthcare.", "options": ["way", "entrance", "access", "door"], "correct_answer": "access", "explanation": "Have access to: Được tiếp cận với."}
+    ]
+  }
+}
