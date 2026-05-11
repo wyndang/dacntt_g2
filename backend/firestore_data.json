@@ -1,0 +1,4608 @@
+{
+    "chat_sessions": {
+        "chat_sessions": {
+            "user_id": "",
+            "messages": [
+                {}
+            ]
+        }
+    },
+    "flashcard_decks": {
+        "fd_001": {
+            "description": "",
+            "create_at": "2026-03-06T04:08:04.348000+00:00",
+            "topic": "",
+            "thumbnail_url": "",
+            "title": "",
+            "total_cards": 0,
+            "deck_id": ""
+        }
+    },
+    "flashcards": {
+        "fc_001": {
+            "pronunciation": "",
+            "translation": "",
+            "word": "",
+            "deck_id": "",
+            "ai_example": "",
+            "card_id": ""
+        }
+    },
+    "learning_progress": {
+        "learningprogress": {
+            "word": "",
+            "repetitions": 1,
+            "ease_factor": 2.5,
+            "ai_example": "",
+            "interval": 1,
+            "user_id": "",
+            "next_review_date": "2026-03-05T05:40:59.725000+00:00",
+            "deck_id": "",
+            "card_id": ""
+        }
+    },
+    "public_decks": {
+        "education_learning_A1": {
+            "description": "Từ vựng độ khó A1: Sẵn sàng cho IELTS và môi trường học thuật",
+            "id": "education_learning_A1",
+            "words": [
+                {
+                    "vi": "trường học",
+                    "example": "I go to school by bus.",
+                    "phonetic": "/skuːl/",
+                    "en": "school"
+                },
+                {
+                    "vi": "quyển sách",
+                    "example": "She is reading an interesting book.",
+                    "phonetic": "/bʊk/",
+                    "en": "book"
+                },
+                {
+                    "vi": "cây bút",
+                    "example": "Can I borrow your blue pen?",
+                    "phonetic": "/pen/",
+                    "en": "pen"
+                },
+                {
+                    "vi": "học sinh",
+                    "example": "He is a good student.",
+                    "phonetic": "/ˈstjuː.dənt/",
+                    "en": "student"
+                },
+                {
+                    "vi": "đọc",
+                    "example": "I love to read before bed.",
+                    "phonetic": "/riːd/",
+                    "en": "read"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=800&auto=format&fit=crop",
+            "title": "Giáo dục & Học thuật - Cấp độ A1",
+            "level": "A1",
+            "topic_id": "education_learning"
+        },
+        "education_learning_A2": {
+            "description": "Từ vựng độ khó A2: Sẵn sàng cho IELTS và môi trường học thuật",
+            "id": "education_learning_A2",
+            "words": [
+                {
+                    "vi": "bài học",
+                    "example": "The English lesson starts at 8 AM.",
+                    "phonetic": "/ˈles.ən/",
+                    "en": "lesson"
+                },
+                {
+                    "vi": "kỳ thi",
+                    "example": "I passed the final exam.",
+                    "phonetic": "/ɪɡˈzæm/",
+                    "en": "exam"
+                },
+                {
+                    "vi": "bài tập về nhà",
+                    "example": "Have you finished your math homework?",
+                    "phonetic": "/ˈhəʊm.wɜːk/",
+                    "en": "homework"
+                },
+                {
+                    "vi": "thư viện",
+                    "example": "We studied together in the library.",
+                    "phonetic": "/ˈlaɪ.brər.i/",
+                    "en": "library"
+                },
+                {
+                    "vi": "môn học",
+                    "example": "Science is my favorite subject.",
+                    "phonetic": "/ˈsʌb.dʒekt/",
+                    "en": "subject"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=800&auto=format&fit=crop",
+            "title": "Giáo dục & Học thuật - Cấp độ A2",
+            "level": "A2",
+            "topic_id": "education_learning"
+        },
+        "education_learning_B1": {
+            "description": "Từ vựng độ khó B1: Sẵn sàng cho IELTS và môi trường học thuật",
+            "id": "education_learning_B1",
+            "words": [
+                {
+                    "vi": "bằng cấp",
+                    "example": "She holds a master's degree in biology.",
+                    "phonetic": "/dɪˈɡriː/",
+                    "en": "degree"
+                },
+                {
+                    "vi": "tốt nghiệp",
+                    "example": "He will graduate from university next year.",
+                    "phonetic": "/ˈɡrædʒ.u.ət/",
+                    "en": "graduate"
+                },
+                {
+                    "vi": "bài tập lớn",
+                    "example": "The history assignment is due on Monday.",
+                    "phonetic": "/əˈsaɪn.mənt/",
+                    "en": "assignment"
+                },
+                {
+                    "vi": "bài giảng",
+                    "example": "The professor delivered a fascinating lecture.",
+                    "phonetic": "/ˈlek.tʃər/",
+                    "en": "lecture"
+                },
+                {
+                    "vi": "học bổng",
+                    "example": "He won a scholarship to study abroad.",
+                    "phonetic": "/ˈskɒl.ə.ʃɪp/",
+                    "en": "scholarship"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=800&auto=format&fit=crop",
+            "title": "Giáo dục & Học thuật - Cấp độ B1",
+            "level": "B1",
+            "topic_id": "education_learning"
+        },
+        "education_learning_B2": {
+            "description": "Từ vựng độ khó B2: Sẵn sàng cho IELTS và môi trường học thuật",
+            "id": "education_learning_B2",
+            "words": [
+                {
+                    "vi": "chương trình giảng dạy",
+                    "example": "Coding has been added to the school curriculum.",
+                    "phonetic": "/kəˈrɪk.jə.ləm/",
+                    "en": "curriculum"
+                },
+                {
+                    "vi": "đạo văn",
+                    "example": "Plagiarism is strictly forbidden here.",
+                    "phonetic": "/ˈpleɪ.dʒər.ɪ.zəm/",
+                    "en": "plagiarism"
+                },
+                {
+                    "vi": "học phí",
+                    "example": "University tuition fees have increased again.",
+                    "phonetic": "/tʃuːˈɪʃ.ən/",
+                    "en": "tuition"
+                },
+                {
+                    "vi": "mù chữ",
+                    "example": "Many children in the region are still illiterate.",
+                    "phonetic": "/ɪˈlɪt.ər.ət/",
+                    "en": "illiterate"
+                },
+                {
+                    "vi": "nhận thức",
+                    "example": "Reading helps improve human cognition.",
+                    "phonetic": "/kɒɡˈnɪʃ.ən/",
+                    "en": "cognition"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=800&auto=format&fit=crop",
+            "title": "Giáo dục & Học thuật - Cấp độ B2",
+            "level": "B2",
+            "topic_id": "education_learning"
+        },
+        "education_learning_C1": {
+            "description": "Từ vựng độ khó C1: Sẵn sàng cho IELTS và môi trường học thuật",
+            "id": "education_learning_C1",
+            "words": [
+                {
+                    "vi": "sư phạm",
+                    "example": "Her approach to pedagogy is highly innovative.",
+                    "phonetic": "/ˈped.ə.ɡɒdʒ.i/",
+                    "en": "pedagogy"
+                },
+                {
+                    "vi": "mang tính giáo huấn",
+                    "example": "The novel has a strongly didactic tone.",
+                    "phonetic": "/daɪˈdæk.tɪk/",
+                    "en": "didactic"
+                },
+                {
+                    "vi": "uyên bác",
+                    "example": "The professor gave an erudite presentation.",
+                    "phonetic": "/ˈer.ʊ.daɪt/",
+                    "en": "erudite"
+                },
+                {
+                    "vi": "nhận thức luận",
+                    "example": "He specializes in the epistemology of science.",
+                    "phonetic": "/ɪˌpɪs.təˈmɒl.ə.dʒi/",
+                    "en": "epistemology"
+                },
+                {
+                    "vi": "dựa trên kinh nghiệm",
+                    "example": "We need empirical evidence to support this theory.",
+                    "phonetic": "/ɪmˈpɪr.ɪ.kəl/",
+                    "en": "empirical"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=800&auto=format&fit=crop",
+            "title": "Giáo dục & Học thuật - Cấp độ C1",
+            "level": "C1",
+            "topic_id": "education_learning"
+        },
+        "education_learning_C2": {
+            "description": "Từ vựng độ khó C2: Sẵn sàng cho IELTS và môi trường học thuật",
+            "id": "education_learning_C2",
+            "words": [
+                {
+                    "vi": "sự thông suốt vạn vật",
+                    "example": "No human being can claim absolute omniscience.",
+                    "phonetic": "/ɒmˈnɪs.i.əns/",
+                    "en": "omniscience"
+                },
+                {
+                    "vi": "thái quá về tiểu tiết học thuật",
+                    "example": "His pedantic teaching style bored the students.",
+                    "phonetic": "/pəˈdæn.tɪk/",
+                    "en": "pedantic"
+                },
+                {
+                    "vi": "phương pháp tự tìm tòi",
+                    "example": "The school adopts a heuristic approach to learning.",
+                    "phonetic": "/hjʊəˈrɪs.tɪk/",
+                    "en": "heuristic"
+                },
+                {
+                    "vi": "người tự học",
+                    "example": "Being an autodidact, he learned to code by himself.",
+                    "phonetic": "/ˌɔː.təʊˈdaɪ.dækt/",
+                    "en": "autodidact"
+                },
+                {
+                    "vi": "làm mờ mịt, khó hiểu",
+                    "example": "The writer deliberately obfuscates the main issue.",
+                    "phonetic": "/ˈɒb.fʌs.keɪt/",
+                    "en": "obfuscate"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=800&auto=format&fit=crop",
+            "title": "Giáo dục & Học thuật - Cấp độ C2",
+            "level": "C2",
+            "topic_id": "education_learning"
+        },
+        "entertainment_media_A1": {
+            "description": "Từ vựng độ khó A1: Điện ảnh, âm nhạc, báo chí và mạng xã hội",
+            "id": "entertainment_media_A1",
+            "words": [
+                {
+                    "vi": "âm nhạc",
+                    "example": "I love listening to music.",
+                    "phonetic": "/ˈmjuː.zɪk/",
+                    "en": "music"
+                },
+                {
+                    "vi": "bộ phim",
+                    "example": "We watched a funny film last night.",
+                    "phonetic": "/fɪlm/",
+                    "en": "film"
+                },
+                {
+                    "vi": "trò chơi",
+                    "example": "Let's play a video game.",
+                    "phonetic": "/ɡeɪm/",
+                    "en": "game"
+                },
+                {
+                    "vi": "xem",
+                    "example": "I watch TV every evening.",
+                    "phonetic": "/wɒtʃ/",
+                    "en": "watch"
+                },
+                {
+                    "vi": "chơi",
+                    "example": "The kids play in the yard.",
+                    "phonetic": "/pleɪ/",
+                    "en": "play"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop",
+            "title": "Giải trí & Truyền thông - Cấp độ A1",
+            "level": "A1",
+            "topic_id": "entertainment_media"
+        },
+        "entertainment_media_A2": {
+            "description": "Từ vựng độ khó A2: Điện ảnh, âm nhạc, báo chí và mạng xã hội",
+            "id": "entertainment_media_A2",
+            "words": [
+                {
+                    "vi": "diễn viên nam",
+                    "example": "He is a famous Hollywood actor.",
+                    "phonetic": "/ˈæk.tər/",
+                    "en": "actor"
+                },
+                {
+                    "vi": "rạp chiếu phim",
+                    "example": "Let's go to the cinema on Friday.",
+                    "phonetic": "/ˈsɪn.ə.mə/",
+                    "en": "cinema"
+                },
+                {
+                    "vi": "tin tức",
+                    "example": "I read the news on my phone.",
+                    "phonetic": "/njuːz/",
+                    "en": "news"
+                },
+                {
+                    "vi": "buổi hòa nhạc",
+                    "example": "The pop concert was amazing.",
+                    "phonetic": "/ˈkɒn.sət/",
+                    "en": "concert"
+                },
+                {
+                    "vi": "vé",
+                    "example": "Did you buy the concert tickets?",
+                    "phonetic": "/ˈtɪk.ɪt/",
+                    "en": "ticket"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop",
+            "title": "Giải trí & Truyền thông - Cấp độ A2",
+            "level": "A2",
+            "topic_id": "entertainment_media"
+        },
+        "entertainment_media_B1": {
+            "description": "Từ vựng độ khó B1: Điện ảnh, âm nhạc, báo chí và mạng xã hội",
+            "id": "entertainment_media_B1",
+            "words": [
+                {
+                    "vi": "khán giả",
+                    "example": "The audience clapped loudly at the end.",
+                    "phonetic": "/ˈɔː.di.əns/",
+                    "en": "audience"
+                },
+                {
+                    "vi": "tạp chí",
+                    "example": "She bought a fashion magazine.",
+                    "phonetic": "/ˌmæɡ.əˈziːn/",
+                    "en": "magazine"
+                },
+                {
+                    "vi": "kênh truyền hình",
+                    "example": "Switch to the sports channel, please.",
+                    "phonetic": "/ˈtʃæn.əl/",
+                    "en": "channel"
+                },
+                {
+                    "vi": "người nổi tiếng",
+                    "example": "The magazine features interviews with celebrities.",
+                    "phonetic": "/səˈleb.rə.ti/",
+                    "en": "celebrity"
+                },
+                {
+                    "vi": "tập phim",
+                    "example": "I can't wait to see the next episode.",
+                    "phonetic": "/ˈep.ɪ.səʊd/",
+                    "en": "episode"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop",
+            "title": "Giải trí & Truyền thông - Cấp độ B1",
+            "level": "B1",
+            "topic_id": "entertainment_media"
+        },
+        "entertainment_media_B2": {
+            "description": "Từ vựng độ khó B2: Điện ảnh, âm nhạc, báo chí và mạng xã hội",
+            "id": "entertainment_media_B2",
+            "words": [
+                {
+                    "vi": "phát sóng",
+                    "example": "The match will be broadcast live tonight.",
+                    "phonetic": "/ˈbrɔːd.kɑːst/",
+                    "en": "broadcast"
+                },
+                {
+                    "vi": "nhà báo",
+                    "example": "The journalist interviewed the prime minister.",
+                    "phonetic": "/ˈdʒɜː.nə.lɪst/",
+                    "en": "journalist"
+                },
+                {
+                    "vi": "sự kiểm duyệt",
+                    "example": "The film was banned due to strict censorship.",
+                    "phonetic": "/ˈsen.sə.ʃɪp/",
+                    "en": "censorship"
+                },
+                {
+                    "vi": "cuộc triển lãm",
+                    "example": "The art exhibition opens next week.",
+                    "phonetic": "/ˌek.sɪˈbɪʃ.ən/",
+                    "en": "exhibition"
+                },
+                {
+                    "vi": "bài phê bình",
+                    "example": "The newspaper published a harsh critique of the movie.",
+                    "phonetic": "/krɪˈtiːk/",
+                    "en": "critique"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop",
+            "title": "Giải trí & Truyền thông - Cấp độ B2",
+            "level": "B2",
+            "topic_id": "entertainment_media"
+        },
+        "entertainment_media_C1": {
+            "description": "Từ vựng độ khó C1: Điện ảnh, âm nhạc, báo chí và mạng xã hội",
+            "id": "entertainment_media_C1",
+            "words": [
+                {
+                    "vi": "sự tuyên truyền",
+                    "example": "The poster was dismissed as political propaganda.",
+                    "phonetic": "/ˌprɒp.əˈɡæn.də/",
+                    "en": "propaganda"
+                },
+                {
+                    "vi": "thợ săn ảnh",
+                    "example": "The actor was chased by the paparazzi.",
+                    "phonetic": "/ˌpæp.ərˈæt.si/",
+                    "en": "paparazzi"
+                },
+                {
+                    "vi": "xu hướng giật gân",
+                    "example": "The tabloid relies on sensationalism to sell copies.",
+                    "phonetic": "/senˈseɪ.ʃən.əl.ɪ.zəm/",
+                    "en": "sensationalism"
+                },
+                {
+                    "vi": "nhan nhản khắp nơi",
+                    "example": "Ads for that brand are ubiquitous on the internet.",
+                    "phonetic": "/juːˈbɪk.wɪ.təs/",
+                    "en": "ubiquitous"
+                },
+                {
+                    "vi": "sự châm biếm",
+                    "example": "The show is a clever satire on modern politics.",
+                    "phonetic": "/ˈsæt.aɪər/",
+                    "en": "satire"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop",
+            "title": "Giải trí & Truyền thông - Cấp độ C1",
+            "level": "C1",
+            "topic_id": "entertainment_media"
+        },
+        "entertainment_media_C2": {
+            "description": "Từ vựng độ khó C2: Điện ảnh, âm nhạc, báo chí và mạng xã hội",
+            "id": "entertainment_media_C2",
+            "words": [
+                {
+                    "vi": "người đập bỏ thần tượng/truyền thống",
+                    "example": "The director is known as a cinematic iconoclast.",
+                    "phonetic": "/aɪˈkɒn.ə.klæst/",
+                    "en": "iconoclast"
+                },
+                {
+                    "vi": "việc cung cấp tin bài cho nhiều báo",
+                    "example": "The comic strip went into national syndication.",
+                    "phonetic": "/ˌsɪn.dɪˈkeɪ.ʃən/",
+                    "en": "syndication"
+                },
+                {
+                    "vi": "sự giống như thật (trong phim/văn học)",
+                    "example": "The historical details add verisimilitude to the novel.",
+                    "phonetic": "/ˌver.ɪ.sɪˈmɪl.ɪ.tjuːd/",
+                    "en": "verisimilitude"
+                },
+                {
+                    "vi": "sớm nở tối tàn",
+                    "example": "Fame in the pop music industry is often ephemeral.",
+                    "phonetic": "/ɪˈfem.ər.əl/",
+                    "en": "ephemeral"
+                },
+                {
+                    "vi": "thói thích nhìn trộm/tò mò đời tư",
+                    "example": "Reality TV often appeals to the audience's voyeurism.",
+                    "phonetic": "/vwɑːˈjɜː.rɪ.zəm/",
+                    "en": "voyeurism"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop",
+            "title": "Giải trí & Truyền thông - Cấp độ C2",
+            "level": "C2",
+            "topic_id": "entertainment_media"
+        },
+        "environment_nature_A1": {
+            "description": "Từ vựng độ khó A1: Biến đổi khí hậu, động vật và trái đất",
+            "id": "environment_nature_A1",
+            "words": [
+                {
+                    "vi": "cái cây",
+                    "example": "There is a big tree in the garden.",
+                    "phonetic": "/triː/",
+                    "en": "tree"
+                },
+                {
+                    "vi": "nước",
+                    "example": "Fish live in the water.",
+                    "phonetic": "/ˈwɔː.tər/",
+                    "en": "water"
+                },
+                {
+                    "vi": "mặt trời",
+                    "example": "The sun is shining brightly.",
+                    "phonetic": "/sʌn/",
+                    "en": "sun"
+                },
+                {
+                    "vi": "động vật",
+                    "example": "The dog is a friendly animal.",
+                    "phonetic": "/ˈæn.ɪ.məl/",
+                    "en": "animal"
+                },
+                {
+                    "vi": "cơn mưa",
+                    "example": "It will rain tomorrow.",
+                    "phonetic": "/reɪn/",
+                    "en": "rain"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop",
+            "title": "Môi trường & Thiên nhiên - Cấp độ A1",
+            "level": "A1",
+            "topic_id": "environment_nature"
+        },
+        "environment_nature_A2": {
+            "description": "Từ vựng độ khó A2: Biến đổi khí hậu, động vật và trái đất",
+            "id": "environment_nature_A2",
+            "words": [
+                {
+                    "vi": "dòng sông",
+                    "example": "We went fishing in the river.",
+                    "phonetic": "/ˈrɪv.ər/",
+                    "en": "river"
+                },
+                {
+                    "vi": "khu rừng",
+                    "example": "Many birds live in the forest.",
+                    "phonetic": "/ˈfɒr.ɪst/",
+                    "en": "forest"
+                },
+                {
+                    "vi": "ngọn núi",
+                    "example": "They climbed the high mountain.",
+                    "phonetic": "/ˈmaʊn.tɪn/",
+                    "en": "mountain"
+                },
+                {
+                    "vi": "thời tiết",
+                    "example": "The weather is very nice today.",
+                    "phonetic": "/ˈweð.ər/",
+                    "en": "weather"
+                },
+                {
+                    "vi": "trái đất",
+                    "example": "The moon goes around the earth.",
+                    "phonetic": "/ɜːθ/",
+                    "en": "earth"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop",
+            "title": "Môi trường & Thiên nhiên - Cấp độ A2",
+            "level": "A2",
+            "topic_id": "environment_nature"
+        },
+        "environment_nature_B1": {
+            "description": "Từ vựng độ khó B1: Biến đổi khí hậu, động vật và trái đất",
+            "id": "environment_nature_B1",
+            "words": [
+                {
+                    "vi": "sự ô nhiễm",
+                    "example": "Air pollution is a major problem in cities.",
+                    "phonetic": "/pəˈluː.ʃən/",
+                    "en": "pollution"
+                },
+                {
+                    "vi": "khí hậu",
+                    "example": "The climate here is very dry.",
+                    "phonetic": "/ˈklaɪ.mət/",
+                    "en": "climate"
+                },
+                {
+                    "vi": "môi trường",
+                    "example": "We must protect the natural environment.",
+                    "phonetic": "/ɪnˈvaɪ.rən.mənt/",
+                    "en": "environment"
+                },
+                {
+                    "vi": "tái chế",
+                    "example": "Don't forget to recycle your plastic bottles.",
+                    "phonetic": "/ˌriːˈsaɪ.kəl/",
+                    "en": "recycle"
+                },
+                {
+                    "vi": "động vật hoang dã",
+                    "example": "The park is a safe haven for local wildlife.",
+                    "phonetic": "/ˈwaɪld.laɪf/",
+                    "en": "wildlife"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop",
+            "title": "Môi trường & Thiên nhiên - Cấp độ B1",
+            "level": "B1",
+            "topic_id": "environment_nature"
+        },
+        "environment_nature_B2": {
+            "description": "Từ vựng độ khó B2: Biến đổi khí hậu, động vật và trái đất",
+            "id": "environment_nature_B2",
+            "words": [
+                {
+                    "vi": "sự bảo tồn",
+                    "example": "Wildlife conservation requires global effort.",
+                    "phonetic": "/ˌkɒn.səˈveɪ.ʃən/",
+                    "en": "conservation"
+                },
+                {
+                    "vi": "hệ sinh thái",
+                    "example": "Pollution can destroy the fragile marine ecosystem.",
+                    "phonetic": "/ˈiː.kəʊˌsɪs.təm/",
+                    "en": "ecosystem"
+                },
+                {
+                    "vi": "tuyệt chủng",
+                    "example": "Dinosaurs went extinct millions of years ago.",
+                    "phonetic": "/ɪkˈstɪŋkt/",
+                    "en": "extinct"
+                },
+                {
+                    "vi": "môi trường sống",
+                    "example": "The panda's natural habitat is shrinking.",
+                    "phonetic": "/ˈhæb.ɪ.tæt/",
+                    "en": "habitat"
+                },
+                {
+                    "vi": "có thể tái tạo",
+                    "example": "Solar and wind are renewable energy sources.",
+                    "phonetic": "/rɪˈnjuː.ə.bəl/",
+                    "en": "renewable"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop",
+            "title": "Môi trường & Thiên nhiên - Cấp độ B2",
+            "level": "B2",
+            "topic_id": "environment_nature"
+        },
+        "environment_nature_C1": {
+            "description": "Từ vựng độ khó C1: Biến đổi khí hậu, động vật và trái đất",
+            "id": "environment_nature_C1",
+            "words": [
+                {
+                    "vi": "đa dạng sinh học",
+                    "example": "The rainforest boasts incredible biodiversity.",
+                    "phonetic": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+                    "en": "biodiversity"
+                },
+                {
+                    "vi": "sự phá rừng",
+                    "example": "Deforestation contributes to global warming.",
+                    "phonetic": "/diːˌfɒr.ɪˈsteɪ.ʃən/",
+                    "en": "deforestation"
+                },
+                {
+                    "vi": "khí thải",
+                    "example": "The government aims to reduce carbon emissions.",
+                    "phonetic": "/ɪˈmɪʃ.ən/",
+                    "en": "emission"
+                },
+                {
+                    "vi": "thảm họa",
+                    "example": "The oil spill was an environmental catastrophe.",
+                    "phonetic": "/kəˈtæs.trə.fi/",
+                    "en": "catastrophe"
+                },
+                {
+                    "vi": "nguyên sơ",
+                    "example": "They camped by a pristine mountain lake.",
+                    "phonetic": "/ˈprɪs.tiːn/",
+                    "en": "pristine"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop",
+            "title": "Môi trường & Thiên nhiên - Cấp độ C1",
+            "level": "C1",
+            "topic_id": "environment_nature"
+        },
+        "environment_nature_C2": {
+            "description": "Từ vựng độ khó C2: Biến đổi khí hậu, động vật và trái đất",
+            "id": "environment_nature_C2",
+            "words": [
+                {
+                    "vi": "có mặt khắp nơi",
+                    "example": "Plastic waste is now ubiquitous in our oceans.",
+                    "phonetic": "/juːˈbɪk.wɪ.təs/",
+                    "en": "ubiquitous"
+                },
+                {
+                    "vi": "sự giảm nhẹ (thiên tai)",
+                    "example": "We need strict policies for disaster mitigation.",
+                    "phonetic": "/ˌmɪt.ɪˈɡeɪ.ʃən/",
+                    "en": "mitigation"
+                },
+                {
+                    "vi": "do con người gây ra",
+                    "example": "Climate change is largely an anthropogenic phenomenon.",
+                    "phonetic": "/ˌæn.θrə.pəˈdʒen.ɪk/",
+                    "en": "anthropogenic"
+                },
+                {
+                    "vi": "sự cộng sinh",
+                    "example": "Bees and flowers live in perfect symbiosis.",
+                    "phonetic": "/ˌsɪm.baɪˈəʊ.sɪs/",
+                    "en": "symbiosis"
+                },
+                {
+                    "vi": "đại hồng thủy/biến động lớn",
+                    "example": "An ecological cataclysm wiped out the species.",
+                    "phonetic": "/ˈkæt.ə.klɪz.əm/",
+                    "en": "cataclysm"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop",
+            "title": "Môi trường & Thiên nhiên - Cấp độ C2",
+            "level": "C2",
+            "topic_id": "environment_nature"
+        },
+        "family_relations_A1": {
+            "description": "Từ vựng độ khó A1: Từ vựng về tình cảm, gia đình và huyết thống",
+            "id": "family_relations_A1",
+            "words": [
+                {
+                    "vi": "mẹ",
+                    "example": "My mother cooks dinner every evening.",
+                    "phonetic": "/ˈmʌð.ər/",
+                    "en": "mother"
+                },
+                {
+                    "vi": "bố",
+                    "example": "His father is an engineer.",
+                    "phonetic": "/ˈfɑː.ðər/",
+                    "en": "father"
+                },
+                {
+                    "vi": "anh/em trai",
+                    "example": "I play soccer with my brother.",
+                    "phonetic": "/ˈbrʌð.ər/",
+                    "en": "brother"
+                },
+                {
+                    "vi": "chị/em gái",
+                    "example": "She looks exactly like her sister.",
+                    "phonetic": "/ˈsɪs.tər/",
+                    "en": "sister"
+                },
+                {
+                    "vi": "bạn bè",
+                    "example": "He is my best friend.",
+                    "phonetic": "/frend/",
+                    "en": "friend"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620288627223-53302f4e8c74?q=80&w=800&auto=format&fit=crop",
+            "title": "Gia đình & Mối quan hệ - Cấp độ A1",
+            "level": "A1",
+            "topic_id": "family_relations"
+        },
+        "family_relations_A2": {
+            "description": "Từ vựng độ khó A2: Từ vựng về tình cảm, gia đình và huyết thống",
+            "id": "family_relations_A2",
+            "words": [
+                {
+                    "vi": "họ hàng",
+                    "example": "Many relatives came to the party.",
+                    "phonetic": "/ˈrel.ə.tɪv/",
+                    "en": "relative"
+                },
+                {
+                    "vi": "cháu trai",
+                    "example": "My nephew is 5 years old.",
+                    "phonetic": "/ˈnef.juː/",
+                    "en": "nephew"
+                },
+                {
+                    "vi": "cháu gái",
+                    "example": "Her niece loves drawing.",
+                    "phonetic": "/niːs/",
+                    "en": "niece"
+                },
+                {
+                    "vi": "đám cưới",
+                    "example": "They invited me to their wedding.",
+                    "phonetic": "/ˈwed.ɪŋ/",
+                    "en": "wedding"
+                },
+                {
+                    "vi": "khách mời",
+                    "example": "We have special guests today.",
+                    "phonetic": "/ɡest/",
+                    "en": "guest"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620288627223-53302f4e8c74?q=80&w=800&auto=format&fit=crop",
+            "title": "Gia đình & Mối quan hệ - Cấp độ A2",
+            "level": "A2",
+            "topic_id": "family_relations"
+        },
+        "family_relations_B1": {
+            "description": "Từ vựng độ khó B1: Từ vựng về tình cảm, gia đình và huyết thống",
+            "id": "family_relations_B1",
+            "words": [
+                {
+                    "vi": "anh chị em ruột",
+                    "example": "Do you have any siblings?",
+                    "phonetic": "/ˈsɪb.lɪŋ/",
+                    "en": "sibling"
+                },
+                {
+                    "vi": "tuổi thơ",
+                    "example": "I had a very happy childhood.",
+                    "phonetic": "/ˈtʃaɪld.hʊd/",
+                    "en": "childhood"
+                },
+                {
+                    "vi": "ly hôn",
+                    "example": "They decided to get a divorce after ten years.",
+                    "phonetic": "/dɪˈvɔːs/",
+                    "en": "divorce"
+                },
+                {
+                    "vi": "cãi vã",
+                    "example": "Kids often argue with their parents.",
+                    "phonetic": "/ˈɑːɡ.juː/",
+                    "en": "argue"
+                },
+                {
+                    "vi": "tha thứ",
+                    "example": "I will never forgive him for lying.",
+                    "phonetic": "/fəˈɡɪv/",
+                    "en": "forgive"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620288627223-53302f4e8c74?q=80&w=800&auto=format&fit=crop",
+            "title": "Gia đình & Mối quan hệ - Cấp độ B1",
+            "level": "B1",
+            "topic_id": "family_relations"
+        },
+        "family_relations_B2": {
+            "description": "Từ vựng độ khó B2: Từ vựng về tình cảm, gia đình và huyết thống",
+            "id": "family_relations_B2",
+            "words": [
+                {
+                    "vi": "sự nuôi dưỡng",
+                    "example": "She had a strict upbringing.",
+                    "phonetic": "/ˈʌpˌbrɪŋ.ɪŋ/",
+                    "en": "upbringing"
+                },
+                {
+                    "vi": "con cái",
+                    "example": "The bird protects its offspring from predators.",
+                    "phonetic": "/ˈɒf.sprɪŋ/",
+                    "en": "offspring"
+                },
+                {
+                    "vi": "người quen",
+                    "example": "He is just a business acquaintance.",
+                    "phonetic": "/əˈkweɪn.təns/",
+                    "en": "acquaintance"
+                },
+                {
+                    "vi": "giống nhau",
+                    "example": "You closely resemble your grandmother.",
+                    "phonetic": "/rɪˈzem.bəl/",
+                    "en": "resemble"
+                },
+                {
+                    "vi": "nuôi nấng",
+                    "example": "Parents must nurture their children's talents.",
+                    "phonetic": "/ˈnɜː.tʃər/",
+                    "en": "nurture"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620288627223-53302f4e8c74?q=80&w=800&auto=format&fit=crop",
+            "title": "Gia đình & Mối quan hệ - Cấp độ B2",
+            "level": "B2",
+            "topic_id": "family_relations"
+        },
+        "family_relations_C1": {
+            "description": "Từ vựng độ khó C1: Từ vựng về tình cảm, gia đình và huyết thống",
+            "id": "family_relations_C1",
+            "words": [
+                {
+                    "vi": "tình máu mủ",
+                    "example": "They felt a strong sense of kinship.",
+                    "phonetic": "/ˈkɪn.ʃɪp/",
+                    "en": "kinship"
+                },
+                {
+                    "vi": "hậu duệ",
+                    "example": "He is a direct descendant of the king.",
+                    "phonetic": "/dɪˈsen.dənt/",
+                    "en": "descendant"
+                },
+                {
+                    "vi": "xa lánh",
+                    "example": "His behavior will only alienate his friends.",
+                    "phonetic": "/ˈeɪ.li.ə.neɪt/",
+                    "en": "alienate"
+                },
+                {
+                    "vi": "sự ghẻ lạnh",
+                    "example": "The argument led to a long estrangement between the brothers.",
+                    "phonetic": "/ɪˈstreɪndʒ.mənt/",
+                    "en": "estrangement"
+                },
+                {
+                    "vi": "không thể tách rời",
+                    "example": "Since childhood, the two girls have been inseparable.",
+                    "phonetic": "/ɪnˈsep.ər.ə.bəl/",
+                    "en": "inseparable"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620288627223-53302f4e8c74?q=80&w=800&auto=format&fit=crop",
+            "title": "Gia đình & Mối quan hệ - Cấp độ C1",
+            "level": "C1",
+            "topic_id": "family_relations"
+        },
+        "family_relations_C2": {
+            "description": "Từ vựng độ khó C2: Từ vựng về tình cảm, gia đình và huyết thống",
+            "id": "family_relations_C2",
+            "words": [
+                {
+                    "vi": "quan hệ huyết thống",
+                    "example": "Marriage within close degrees of consanguinity is illegal.",
+                    "phonetic": "/ˌkɒn.sæŋˈɡwɪn.ə.ti/",
+                    "en": "consanguinity"
+                },
+                {
+                    "vi": "tổ tiên",
+                    "example": "He is considered the progenitor of modern art.",
+                    "phonetic": "/prəʊˈdʒen.ɪ.tər/",
+                    "en": "progenitor"
+                },
+                {
+                    "vi": "thuộc về anh em",
+                    "example": "They share a strong fraternal bond.",
+                    "phonetic": "/frəˈtɜː.nəl/",
+                    "en": "fraternal"
+                },
+                {
+                    "vi": "sợ vợ/yêu vợ thái quá",
+                    "example": "The uxorious husband agreed to all her demands.",
+                    "phonetic": "/ʌkˈsɔː.ri.əs/",
+                    "en": "uxorious"
+                },
+                {
+                    "vi": "đạo hiếu",
+                    "example": "He always treats his parents with filial respect.",
+                    "phonetic": "/ˈfɪl.i.əl/",
+                    "en": "filial"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1620288627223-53302f4e8c74?q=80&w=800&auto=format&fit=crop",
+            "title": "Gia đình & Mối quan hệ - Cấp độ C2",
+            "level": "C2",
+            "topic_id": "family_relations"
+        },
+        "food_dining_A1": {
+            "description": "Từ vựng độ khó A1: Nguyên liệu, cách nấu nướng và nhà hàng",
+            "id": "food_dining_A1",
+            "words": [
+                {
+                    "vi": "nước",
+                    "example": "I need to drink some water.",
+                    "phonetic": "/ˈwɔː.tər/",
+                    "en": "water"
+                },
+                {
+                    "vi": "thức ăn",
+                    "example": "This food is very tasty.",
+                    "phonetic": "/fuːd/",
+                    "en": "food"
+                },
+                {
+                    "vi": "ăn",
+                    "example": "What do you want to eat?",
+                    "phonetic": "/iːt/",
+                    "en": "eat"
+                },
+                {
+                    "vi": "uống",
+                    "example": "She likes to drink tea.",
+                    "phonetic": "/drɪŋk/",
+                    "en": "drink"
+                },
+                {
+                    "vi": "quả táo",
+                    "example": "He ate a red apple.",
+                    "phonetic": "/ˈæp.əl/",
+                    "en": "apple"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1625631980783-169f4492bfd3?q=80&w=800&auto=format&fit=crop",
+            "title": "Ẩm thực & Ăn uống - Cấp độ A1",
+            "level": "A1",
+            "topic_id": "food_dining"
+        },
+        "food_dining_A2": {
+            "description": "Từ vựng độ khó A2: Nguyên liệu, cách nấu nướng và nhà hàng",
+            "id": "food_dining_A2",
+            "words": [
+                {
+                    "vi": "nhà hàng",
+                    "example": "Let's go to a restaurant for dinner.",
+                    "phonetic": "/ˈres.trɒnt/",
+                    "en": "restaurant"
+                },
+                {
+                    "vi": "thực đơn",
+                    "example": "Can I see the menu, please?",
+                    "phonetic": "/ˈmen.juː/",
+                    "en": "menu"
+                },
+                {
+                    "vi": "bữa sáng",
+                    "example": "I had eggs for breakfast.",
+                    "phonetic": "/ˈbrek.fəst/",
+                    "en": "breakfast"
+                },
+                {
+                    "vi": "bữa tối",
+                    "example": "Dinner is ready!",
+                    "phonetic": "/ˈdɪn.ər/",
+                    "en": "dinner"
+                },
+                {
+                    "vi": "ngọt",
+                    "example": "This cake is too sweet.",
+                    "phonetic": "/swiːt/",
+                    "en": "sweet"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1625631980783-169f4492bfd3?q=80&w=800&auto=format&fit=crop",
+            "title": "Ẩm thực & Ăn uống - Cấp độ A2",
+            "level": "A2",
+            "topic_id": "food_dining"
+        },
+        "food_dining_B1": {
+            "description": "Từ vựng độ khó B1: Nguyên liệu, cách nấu nướng và nhà hàng",
+            "id": "food_dining_B1",
+            "words": [
+                {
+                    "vi": "công thức nấu ăn",
+                    "example": "I found a great recipe for chocolate cookies.",
+                    "phonetic": "/ˈres.ɪ.pi/",
+                    "en": "recipe"
+                },
+                {
+                    "vi": "nguyên liệu",
+                    "example": "Do we have all the ingredients for the soup?",
+                    "phonetic": "/ɪnˈɡriː.di.ənt/",
+                    "en": "ingredient"
+                },
+                {
+                    "vi": "ngon miệng",
+                    "example": "The meal you cooked was delicious.",
+                    "phonetic": "/dɪˈlɪʃ.əs/",
+                    "en": "delicious"
+                },
+                {
+                    "vi": "người ăn chay",
+                    "example": "The restaurant offers many vegetarian options.",
+                    "phonetic": "/ˌvedʒ.ɪˈteə.ri.ən/",
+                    "en": "vegetarian"
+                },
+                {
+                    "vi": "món tráng miệng",
+                    "example": "We had ice cream for dessert.",
+                    "phonetic": "/dɪˈzɜːt/",
+                    "en": "dessert"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1625631980783-169f4492bfd3?q=80&w=800&auto=format&fit=crop",
+            "title": "Ẩm thực & Ăn uống - Cấp độ B1",
+            "level": "B1",
+            "topic_id": "food_dining"
+        },
+        "food_dining_B2": {
+            "description": "Từ vựng độ khó B2: Nguyên liệu, cách nấu nướng và nhà hàng",
+            "id": "food_dining_B2",
+            "words": [
+                {
+                    "vi": "ẩm thực",
+                    "example": "Italian cuisine is famous worldwide.",
+                    "phonetic": "/kwɪˈziːn/",
+                    "en": "cuisine"
+                },
+                {
+                    "vi": "dinh dưỡng",
+                    "example": "Good nutrition is essential for growing children.",
+                    "phonetic": "/njuːˈtrɪʃ.ən/",
+                    "en": "nutrition"
+                },
+                {
+                    "vi": "thuộc về nấu nướng",
+                    "example": "She possesses excellent culinary skills.",
+                    "phonetic": "/ˈkʌl.ɪ.nər.i/",
+                    "en": "culinary"
+                },
+                {
+                    "vi": "sự thèm ăn",
+                    "example": "The long walk gave me a huge appetite.",
+                    "phonetic": "/ˈæp.ə.taɪt/",
+                    "en": "appetite"
+                },
+                {
+                    "vi": "đồ uống",
+                    "example": "What beverage would you like to order?",
+                    "phonetic": "/ˈbev.ər.ɪdʒ/",
+                    "en": "beverage"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1625631980783-169f4492bfd3?q=80&w=800&auto=format&fit=crop",
+            "title": "Ẩm thực & Ăn uống - Cấp độ B2",
+            "level": "B2",
+            "topic_id": "food_dining"
+        },
+        "food_dining_C1": {
+            "description": "Từ vựng độ khó C1: Nguyên liệu, cách nấu nướng và nhà hàng",
+            "id": "food_dining_C1",
+            "words": [
+                {
+                    "vi": "nghệ thuật sành ăn",
+                    "example": "Molecular gastronomy blends physics with food.",
+                    "phonetic": "/ɡæsˈtrɒn.ə.mi/",
+                    "en": "gastronomy"
+                },
+                {
+                    "vi": "thói háu ăn",
+                    "example": "He was criticized for his absolute gluttony.",
+                    "phonetic": "/ˈɡlʌt.ən.i/",
+                    "en": "gluttony"
+                },
+                {
+                    "vi": "người sành sỏi",
+                    "example": "He is a wine connoisseur.",
+                    "phonetic": "/ˌkɒn.əˈsɜːr/",
+                    "en": "connoisseur"
+                },
+                {
+                    "vi": "mọng nước",
+                    "example": "The chef served a succulent piece of steak.",
+                    "phonetic": "/ˈsʌk.jə.lənt/",
+                    "en": "succulent"
+                },
+                {
+                    "vi": "ngon miệng/dễ chấp nhận",
+                    "example": "They tried to make the diet food more palatable.",
+                    "phonetic": "/ˈpæl.ə.tə.bəl/",
+                    "en": "palatable"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1625631980783-169f4492bfd3?q=80&w=800&auto=format&fit=crop",
+            "title": "Ẩm thực & Ăn uống - Cấp độ C1",
+            "level": "C1",
+            "topic_id": "food_dining"
+        },
+        "food_dining_C2": {
+            "description": "Từ vựng độ khó C2: Nguyên liệu, cách nấu nướng và nhà hàng",
+            "id": "food_dining_C2",
+            "words": [
+                {
+                    "vi": "người theo chủ nghĩa hưởng thụ (ăn uống)",
+                    "example": "They enjoyed an epicurean feast at the gala.",
+                    "phonetic": "/ˌep.ɪ.kjʊəˈriː.ən/",
+                    "en": "epicurean"
+                },
+                {
+                    "vi": "thỏa mãn (cơn đói)",
+                    "example": "Nothing could satiate his endless hunger.",
+                    "phonetic": "/ˈseɪ.ʃi.eɪt/",
+                    "en": "satiate"
+                },
+                {
+                    "vi": "không thể thỏa mãn",
+                    "example": "He has an insatiable appetite for spicy food.",
+                    "phonetic": "/ɪnˈseɪ.ʃə.bəl/",
+                    "en": "insatiable"
+                },
+                {
+                    "vi": "ngọt ngấy",
+                    "example": "The dessert had a cloying sweetness.",
+                    "phonetic": "/ˈklɔɪ.ɪŋ/",
+                    "en": "cloying"
+                },
+                {
+                    "vi": "ngấu nghiến",
+                    "example": "The teenager is a voracious eater.",
+                    "phonetic": "/vəˈreɪ.ʃəs/",
+                    "en": "voracious"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1625631980783-169f4492bfd3?q=80&w=800&auto=format&fit=crop",
+            "title": "Ẩm thực & Ăn uống - Cấp độ C2",
+            "level": "C2",
+            "topic_id": "food_dining"
+        },
+        "health_medicine_A1": {
+            "description": "Từ vựng độ khó A1: Bệnh tật, thuốc men và lối sống lành mạnh",
+            "id": "health_medicine_A1",
+            "words": [
+                {
+                    "vi": "ốm",
+                    "example": "I feel sick today.",
+                    "phonetic": "/sɪk/",
+                    "en": "sick"
+                },
+                {
+                    "vi": "bác sĩ",
+                    "example": "You should see a doctor.",
+                    "phonetic": "/ˈdɒk.tər/",
+                    "en": "doctor"
+                },
+                {
+                    "vi": "bệnh viện",
+                    "example": "The hospital is near my house.",
+                    "phonetic": "/ˈhɒs.pɪ.təl/",
+                    "en": "hospital"
+                },
+                {
+                    "vi": "đầu",
+                    "example": "I bumped my head on the door.",
+                    "phonetic": "/hed/",
+                    "en": "head"
+                },
+                {
+                    "vi": "đau đớn",
+                    "example": "He felt a sharp pain in his leg.",
+                    "phonetic": "/peɪn/",
+                    "en": "pain"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1631556097152-c3132bfbc0bd?q=80&w=800&auto=format&fit=crop",
+            "title": "Sức khỏe & Y tế - Cấp độ A1",
+            "level": "A1",
+            "topic_id": "health_medicine"
+        },
+        "health_medicine_A2": {
+            "description": "Từ vựng độ khó A2: Bệnh tật, thuốc men và lối sống lành mạnh",
+            "id": "health_medicine_A2",
+            "words": [
+                {
+                    "vi": "thuốc",
+                    "example": "Did you take your medicine?",
+                    "phonetic": "/ˈmed.ɪ.sən/",
+                    "en": "medicine"
+                },
+                {
+                    "vi": "y tá",
+                    "example": "The nurse checked my temperature.",
+                    "phonetic": "/nɜːs/",
+                    "en": "nurse"
+                },
+                {
+                    "vi": "khỏe mạnh",
+                    "example": "Eating vegetables keeps you healthy.",
+                    "phonetic": "/ˈhel.θi/",
+                    "en": "healthy"
+                },
+                {
+                    "vi": "nha sĩ",
+                    "example": "I go to the dentist twice a year.",
+                    "phonetic": "/ˈden.tɪst/",
+                    "en": "dentist"
+                },
+                {
+                    "vi": "máu",
+                    "example": "There was blood on his shirt.",
+                    "phonetic": "/blʌd/",
+                    "en": "blood"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1631556097152-c3132bfbc0bd?q=80&w=800&auto=format&fit=crop",
+            "title": "Sức khỏe & Y tế - Cấp độ A2",
+            "level": "A2",
+            "topic_id": "health_medicine"
+        },
+        "health_medicine_B1": {
+            "description": "Từ vựng độ khó B1: Bệnh tật, thuốc men và lối sống lành mạnh",
+            "id": "health_medicine_B1",
+            "words": [
+                {
+                    "vi": "căn bệnh",
+                    "example": "Heart disease is very common here.",
+                    "phonetic": "/dɪˈziːz/",
+                    "en": "disease"
+                },
+                {
+                    "vi": "phẫu thuật",
+                    "example": "She needs surgery on her knee.",
+                    "phonetic": "/ˈsɜː.dʒər.i/",
+                    "en": "surgery"
+                },
+                {
+                    "vi": "triệu chứng",
+                    "example": "Fever is a common symptom of the flu.",
+                    "phonetic": "/ˈsɪmp.təm/",
+                    "en": "symptom"
+                },
+                {
+                    "vi": "hiệu thuốc",
+                    "example": "I bought aspirin at the pharmacy.",
+                    "phonetic": "/ˈfɑː.mə.si/",
+                    "en": "pharmacy"
+                },
+                {
+                    "vi": "hồi phục",
+                    "example": "It took him weeks to recover from the illness.",
+                    "phonetic": "/rɪˈkʌv.ər/",
+                    "en": "recover"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1631556097152-c3132bfbc0bd?q=80&w=800&auto=format&fit=crop",
+            "title": "Sức khỏe & Y tế - Cấp độ B1",
+            "level": "B1",
+            "topic_id": "health_medicine"
+        },
+        "health_medicine_B2": {
+            "description": "Từ vựng độ khó B2: Bệnh tật, thuốc men và lối sống lành mạnh",
+            "id": "health_medicine_B2",
+            "words": [
+                {
+                    "vi": "miễn dịch",
+                    "example": "Vaccines help build your immune system.",
+                    "phonetic": "/ɪˈmjuːn/",
+                    "en": "immune"
+                },
+                {
+                    "vi": "mãn tính",
+                    "example": "He suffers from chronic back pain.",
+                    "phonetic": "/ˈkrɒn.ɪk/",
+                    "en": "chronic"
+                },
+                {
+                    "vi": "đơn thuốc",
+                    "example": "You need a prescription for these pills.",
+                    "phonetic": "/prɪˈskrɪp.ʃən/",
+                    "en": "prescription"
+                },
+                {
+                    "vi": "vắc-xin",
+                    "example": "Researchers developed a new COVID-19 vaccine.",
+                    "phonetic": "/ˈvæk.siːn/",
+                    "en": "vaccine"
+                },
+                {
+                    "vi": "sự chẩn đoán",
+                    "example": "The early diagnosis saved her life.",
+                    "phonetic": "/ˌdaɪ.əɡˈnəʊ.sɪs/",
+                    "en": "diagnosis"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1631556097152-c3132bfbc0bd?q=80&w=800&auto=format&fit=crop",
+            "title": "Sức khỏe & Y tế - Cấp độ B2",
+            "level": "B2",
+            "topic_id": "health_medicine"
+        },
+        "health_medicine_C1": {
+            "description": "Từ vựng độ khó C1: Bệnh tật, thuốc men và lối sống lành mạnh",
+            "id": "health_medicine_C1",
+            "words": [
+                {
+                    "vi": "dịch bệnh",
+                    "example": "The flu epidemic spread quickly across the country.",
+                    "phonetic": "/ˌep.ɪˈdem.ɪk/",
+                    "en": "epidemic"
+                },
+                {
+                    "vi": "tiên lượng bệnh",
+                    "example": "The doctor gave a positive prognosis for her recovery.",
+                    "phonetic": "/prɒɡˈnəʊ.sɪs/",
+                    "en": "prognosis"
+                },
+                {
+                    "vi": "ít vận động",
+                    "example": "A sedentary lifestyle can lead to obesity.",
+                    "phonetic": "/ˈsed.ən.tər.i/",
+                    "en": "sedentary"
+                },
+                {
+                    "vi": "sự trao đổi chất",
+                    "example": "Exercise helps to speed up your metabolism.",
+                    "phonetic": "/məˈtæb.əl.ɪ.zəm/",
+                    "en": "metabolism"
+                },
+                {
+                    "vi": "thuốc giả dược",
+                    "example": "Half the patients were given a placebo.",
+                    "phonetic": "/pləˈsiː.bəʊ/",
+                    "en": "placebo"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1631556097152-c3132bfbc0bd?q=80&w=800&auto=format&fit=crop",
+            "title": "Sức khỏe & Y tế - Cấp độ C1",
+            "level": "C1",
+            "topic_id": "health_medicine"
+        },
+        "health_medicine_C2": {
+            "description": "Từ vựng độ khó C2: Bệnh tật, thuốc men và lối sống lành mạnh",
+            "id": "health_medicine_C2",
+            "words": [
+                {
+                    "vi": "bệnh lý học",
+                    "example": "She is studying plant pathology.",
+                    "phonetic": "/pəˈθɒl.ə.dʒi/",
+                    "en": "pathology"
+                },
+                {
+                    "vi": "gây ung thư",
+                    "example": "Cigarette smoke contains carcinogenic substances.",
+                    "phonetic": "/ˌkɑː.sɪ.nəˈdʒen.ɪk/",
+                    "en": "carcinogenic"
+                },
+                {
+                    "vi": "trợ tử",
+                    "example": "The debate over legalizing euthanasia continues.",
+                    "phonetic": "/ˌjuː.θəˈneɪ.zi.ə/",
+                    "en": "euthanasia"
+                },
+                {
+                    "vi": "chứng hoang tưởng bệnh tật",
+                    "example": "My uncle is a hypochondriac who visits the clinic weekly.",
+                    "phonetic": "/ˌhaɪ.pəˈkɒn.dri.æk/",
+                    "en": "hypochondriac"
+                },
+                {
+                    "vi": "giảm nhẹ (triệu chứng)",
+                    "example": "The clinic provides palliative care for terminally ill patients.",
+                    "phonetic": "/ˈpæl.i.ə.tɪv/",
+                    "en": "palliative"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1631556097152-c3132bfbc0bd?q=80&w=800&auto=format&fit=crop",
+            "title": "Sức khỏe & Y tế - Cấp độ C2",
+            "level": "C2",
+            "topic_id": "health_medicine"
+        },
+        "society_culture_A1": {
+            "description": "Từ vựng độ khó A1: Chính trị, tôn giáo, pháp luật và đời sống",
+            "id": "society_culture_A1",
+            "words": [
+                {
+                    "vi": "mọi người",
+                    "example": "There are many people in the park.",
+                    "phonetic": "/ˈpiː.pəl/",
+                    "en": "people"
+                },
+                {
+                    "vi": "thành phố",
+                    "example": "London is a very big city.",
+                    "phonetic": "/ˈsɪt.i/",
+                    "en": "city"
+                },
+                {
+                    "vi": "quốc gia",
+                    "example": "Which country are you from?",
+                    "phonetic": "/ˈkʌn.tri/",
+                    "en": "country"
+                },
+                {
+                    "vi": "luật pháp",
+                    "example": "We must obey the law.",
+                    "phonetic": "/lɔː/",
+                    "en": "law"
+                },
+                {
+                    "vi": "đàn ông",
+                    "example": "That man is my uncle.",
+                    "phonetic": "/mæn/",
+                    "en": "man"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1612297722143-6d0d2b9ea424?q=80&w=800&auto=format&fit=crop",
+            "title": "Xã hội & Văn hóa - Cấp độ A1",
+            "level": "A1",
+            "topic_id": "society_culture"
+        },
+        "society_culture_A2": {
+            "description": "Từ vựng độ khó A2: Chính trị, tôn giáo, pháp luật và đời sống",
+            "id": "society_culture_A2",
+            "words": [
+                {
+                    "vi": "văn hóa",
+                    "example": "I love learning about Japanese culture.",
+                    "phonetic": "/ˈkʌl.tʃər/",
+                    "en": "culture"
+                },
+                {
+                    "vi": "cảnh sát",
+                    "example": "Call the police immediately!",
+                    "phonetic": "/pəˈliːs/",
+                    "en": "police"
+                },
+                {
+                    "vi": "tôn giáo",
+                    "example": "Freedom of religion is a human right.",
+                    "phonetic": "/rɪˈlɪdʒ.ən/",
+                    "en": "religion"
+                },
+                {
+                    "vi": "chính phủ",
+                    "example": "The government raised taxes this year.",
+                    "phonetic": "/ˈɡʌv.ən.mənt/",
+                    "en": "government"
+                },
+                {
+                    "vi": "xã hội",
+                    "example": "Technology has changed modern society.",
+                    "phonetic": "/səˈsaɪ.ə.ti/",
+                    "en": "society"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1612297722143-6d0d2b9ea424?q=80&w=800&auto=format&fit=crop",
+            "title": "Xã hội & Văn hóa - Cấp độ A2",
+            "level": "A2",
+            "topic_id": "society_culture"
+        },
+        "society_culture_B1": {
+            "description": "Từ vựng độ khó B1: Chính trị, tôn giáo, pháp luật và đời sống",
+            "id": "society_culture_B1",
+            "words": [
+                {
+                    "vi": "cuộc bầu cử",
+                    "example": "Who will win the next presidential election?",
+                    "phonetic": "/iˈlek.ʃən/",
+                    "en": "election"
+                },
+                {
+                    "vi": "sự nghèo đói",
+                    "example": "The charity aims to reduce child poverty.",
+                    "phonetic": "/ˈpɒv.ə.ti/",
+                    "en": "poverty"
+                },
+                {
+                    "vi": "cộng đồng",
+                    "example": "The local community supported the project.",
+                    "phonetic": "/kəˈmjuː.nə.ti/",
+                    "en": "community"
+                },
+                {
+                    "vi": "tội phạm",
+                    "example": "The crime rate has dropped in our city.",
+                    "phonetic": "/kraɪm/",
+                    "en": "crime"
+                },
+                {
+                    "vi": "truyền thống",
+                    "example": "It's a tradition to eat turkey on Thanksgiving.",
+                    "phonetic": "/trəˈdɪʃ.ən/",
+                    "en": "tradition"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1612297722143-6d0d2b9ea424?q=80&w=800&auto=format&fit=crop",
+            "title": "Xã hội & Văn hóa - Cấp độ B1",
+            "level": "B1",
+            "topic_id": "society_culture"
+        },
+        "society_culture_B2": {
+            "description": "Từ vựng độ khó B2: Chính trị, tôn giáo, pháp luật và đời sống",
+            "id": "society_culture_B2",
+            "words": [
+                {
+                    "vi": "dân chủ",
+                    "example": "A healthy democracy requires free speech.",
+                    "phonetic": "/dɪˈmɒk.rə.si/",
+                    "en": "democracy"
+                },
+                {
+                    "vi": "sự phân biệt đối xử",
+                    "example": "The law prohibits discrimination based on gender.",
+                    "phonetic": "/dɪˌskrɪm.ɪˈneɪ.ʃən/",
+                    "en": "discrimination"
+                },
+                {
+                    "vi": "di sản",
+                    "example": "We must preserve our national heritage.",
+                    "phonetic": "/ˈher.ɪ.tɪdʒ/",
+                    "en": "heritage"
+                },
+                {
+                    "vi": "sự lập pháp",
+                    "example": "New legislation on road safety was passed.",
+                    "phonetic": "/ˌledʒ.ɪˈsleɪ.ʃən/",
+                    "en": "legislation"
+                },
+                {
+                    "vi": "định kiến",
+                    "example": "Education can help to overcome racial prejudice.",
+                    "phonetic": "/ˈpredʒ.ə.dɪs/",
+                    "en": "prejudice"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1612297722143-6d0d2b9ea424?q=80&w=800&auto=format&fit=crop",
+            "title": "Xã hội & Văn hóa - Cấp độ B2",
+            "level": "B2",
+            "topic_id": "society_culture"
+        },
+        "society_culture_C1": {
+            "description": "Từ vựng độ khó C1: Chính trị, tôn giáo, pháp luật và đời sống",
+            "id": "society_culture_C1",
+            "words": [
+                {
+                    "vi": "quan liêu",
+                    "example": "The reform was delayed by endless bureaucracy.",
+                    "phonetic": "/bjʊəˈrɒk.rə.si/",
+                    "en": "bureaucracy"
+                },
+                {
+                    "vi": "gạt ra ngoài lề xã hội",
+                    "example": "Poor communities often feel marginalized by politicians.",
+                    "phonetic": "/ˈmɑː.dʒɪ.nəl.aɪz/",
+                    "en": "marginalize"
+                },
+                {
+                    "vi": "bình đẳng chủ nghĩa",
+                    "example": "They are striving to create a more egalitarian society.",
+                    "phonetic": "/ɪˌɡæl.ɪˈteə.ri.ən/",
+                    "en": "egalitarian"
+                },
+                {
+                    "vi": "thế tục (không dính líu tôn giáo)",
+                    "example": "The constitution guarantees a secular state.",
+                    "phonetic": "/ˈsek.jə.lər/",
+                    "en": "secular"
+                },
+                {
+                    "vi": "đồng hóa",
+                    "example": "Immigrants are expected to assimilate into the culture.",
+                    "phonetic": "/əˈsɪm.ɪ.leɪt/",
+                    "en": "assimilate"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1612297722143-6d0d2b9ea424?q=80&w=800&auto=format&fit=crop",
+            "title": "Xã hội & Văn hóa - Cấp độ C1",
+            "level": "C1",
+            "topic_id": "society_culture"
+        },
+        "society_culture_C2": {
+            "description": "Từ vựng độ khó C2: Chính trị, tôn giáo, pháp luật và đời sống",
+            "id": "society_culture_C2",
+            "words": [
+                {
+                    "vi": "quyền bá chủ",
+                    "example": "The empire expanded to maintain its regional hegemony.",
+                    "phonetic": "/hɪˈdʒem.ə.ni/",
+                    "en": "hegemony"
+                },
+                {
+                    "vi": "xảo quyệt, thủ đoạn (chính trị)",
+                    "example": "The dictator used machiavellian tactics to stay in power.",
+                    "phonetic": "/ˌmæk.i.əˈvel.i.ən/",
+                    "en": "machiavellian"
+                },
+                {
+                    "vi": "kẻ mị dân",
+                    "example": "The demagogue won votes by appealing to anger and fear.",
+                    "phonetic": "/ˈdem.ə.ɡɒɡ/",
+                    "en": "demagogue"
+                },
+                {
+                    "vi": "hà khắc (luật pháp)",
+                    "example": "The rebels protested against the draconian laws.",
+                    "phonetic": "/drəˈkəʊ.ni.ən/",
+                    "en": "draconian"
+                },
+                {
+                    "vi": "thiển cận, cục bộ",
+                    "example": "Voters are often more concerned with parochial issues.",
+                    "phonetic": "/pəˈrəʊ.ki.əl/",
+                    "en": "parochial"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1612297722143-6d0d2b9ea424?q=80&w=800&auto=format&fit=crop",
+            "title": "Xã hội & Văn hóa - Cấp độ C2",
+            "level": "C2",
+            "topic_id": "society_culture"
+        },
+        "tech_science_A1": {
+            "description": "Từ vựng độ khó A1: IT, Vũ trụ, AI và các phát minh tương lai",
+            "id": "tech_science_A1",
+            "words": [
+                {
+                    "vi": "máy tính",
+                    "example": "I use a computer to do my homework.",
+                    "phonetic": "/kəmˈpjuː.tər/",
+                    "en": "computer"
+                },
+                {
+                    "vi": "điện thoại",
+                    "example": "She is talking on the phone.",
+                    "phonetic": "/fəʊn/",
+                    "en": "phone"
+                },
+                {
+                    "vi": "màn hình",
+                    "example": "The TV screen is very large.",
+                    "phonetic": "/skriːn/",
+                    "en": "screen"
+                },
+                {
+                    "vi": "con chuột",
+                    "example": "Click the left button on the mouse.",
+                    "phonetic": "/maʊs/",
+                    "en": "mouse"
+                },
+                {
+                    "vi": "mạng",
+                    "example": "I read the news on the internet.",
+                    "phonetic": "/ˈɪn.tə.net/",
+                    "en": "internet"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?q=80&w=800&auto=format&fit=crop",
+            "title": "Công nghệ & Khoa học - Cấp độ A1",
+            "level": "A1",
+            "topic_id": "tech_science"
+        },
+        "tech_science_A2": {
+            "description": "Từ vựng độ khó A2: IT, Vũ trụ, AI và các phát minh tương lai",
+            "id": "tech_science_A2",
+            "words": [
+                {
+                    "vi": "phần mềm",
+                    "example": "You need to update the software.",
+                    "phonetic": "/ˈsɒft.weər/",
+                    "en": "software"
+                },
+                {
+                    "vi": "phần cứng",
+                    "example": "The company sells computer hardware.",
+                    "phonetic": "/ˈhɑːd.weər/",
+                    "en": "hardware"
+                },
+                {
+                    "vi": "mật khẩu",
+                    "example": "Never share your password with anyone.",
+                    "phonetic": "/ˈpɑːs.wɜːd/",
+                    "en": "password"
+                },
+                {
+                    "vi": "bàn phím",
+                    "example": "Some letters on my keyboard are broken.",
+                    "phonetic": "/ˈkiː.bɔːd/",
+                    "en": "keyboard"
+                },
+                {
+                    "vi": "tải xuống",
+                    "example": "You can download the app for free.",
+                    "phonetic": "/ˌdaʊnˈləʊd/",
+                    "en": "download"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?q=80&w=800&auto=format&fit=crop",
+            "title": "Công nghệ & Khoa học - Cấp độ A2",
+            "level": "A2",
+            "topic_id": "tech_science"
+        },
+        "tech_science_B1": {
+            "description": "Từ vựng độ khó B1: IT, Vũ trụ, AI và các phát minh tương lai",
+            "id": "tech_science_B1",
+            "words": [
+                {
+                    "vi": "cơ sở dữ liệu",
+                    "example": "All customer info is stored in the database.",
+                    "phonetic": "/ˈdeɪ.tə.beɪs/",
+                    "en": "database"
+                },
+                {
+                    "vi": "mạng lưới",
+                    "example": "Our school has a secure wireless network.",
+                    "phonetic": "/ˈnet.wɜːk/",
+                    "en": "network"
+                },
+                {
+                    "vi": "trình duyệt",
+                    "example": "Which web browser do you use?",
+                    "phonetic": "/ˈbraʊ.zər/",
+                    "en": "browser"
+                },
+                {
+                    "vi": "sự đổi mới",
+                    "example": "Technological innovation has changed our lives.",
+                    "phonetic": "/ˌɪn.əˈveɪ.ʃən/",
+                    "en": "innovation"
+                },
+                {
+                    "vi": "thiết bị",
+                    "example": "This device tracks your heart rate.",
+                    "phonetic": "/dɪˈvaɪs/",
+                    "en": "device"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?q=80&w=800&auto=format&fit=crop",
+            "title": "Công nghệ & Khoa học - Cấp độ B1",
+            "level": "B1",
+            "topic_id": "tech_science"
+        },
+        "tech_science_B2": {
+            "description": "Từ vựng độ khó B2: IT, Vũ trụ, AI và các phát minh tương lai",
+            "id": "tech_science_B2",
+            "words": [
+                {
+                    "vi": "thuật toán",
+                    "example": "The search engine uses a complex algorithm.",
+                    "phonetic": "/ˈæl.ɡə.rɪ.ðəm/",
+                    "en": "algorithm"
+                },
+                {
+                    "vi": "mã hóa",
+                    "example": "Data encryption protects your privacy.",
+                    "phonetic": "/ɪnˈkrɪp.ʃən/",
+                    "en": "encryption"
+                },
+                {
+                    "vi": "nhân tạo",
+                    "example": "Artificial intelligence is advancing rapidly.",
+                    "phonetic": "/ˌɑː.tɪˈfɪʃ.əl/",
+                    "en": "artificial"
+                },
+                {
+                    "vi": "ảo",
+                    "example": "They held a virtual meeting online.",
+                    "phonetic": "/ˈvɜː.tʃu.əl/",
+                    "en": "virtual"
+                },
+                {
+                    "vi": "quỹ đạo",
+                    "example": "The satellite was launched into Earth's orbit.",
+                    "phonetic": "/ˈɔː.bɪt/",
+                    "en": "orbit"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?q=80&w=800&auto=format&fit=crop",
+            "title": "Công nghệ & Khoa học - Cấp độ B2",
+            "level": "B2",
+            "topic_id": "tech_science"
+        },
+        "tech_science_C1": {
+            "description": "Từ vựng độ khó C1: IT, Vũ trụ, AI và các phát minh tương lai",
+            "id": "tech_science_C1",
+            "words": [
+                {
+                    "vi": "lượng tử",
+                    "example": "Quantum mechanics is a difficult subject.",
+                    "phonetic": "/ˈkwɒn.təm/",
+                    "en": "quantum"
+                },
+                {
+                    "vi": "công nghệ nano",
+                    "example": "Nanotechnology could revolutionize medicine.",
+                    "phonetic": "/ˌnæn.əʊ.tekˈnɒl.ə.dʒi/",
+                    "en": "nanotechnology"
+                },
+                {
+                    "vi": "đo lường từ xa",
+                    "example": "The rocket sent telemetry data back to base.",
+                    "phonetic": "/təˈlem.ə.tri/",
+                    "en": "telemetry"
+                },
+                {
+                    "vi": "điều khiển học",
+                    "example": "He wrote a paper on the history of cybernetics.",
+                    "phonetic": "/ˌsaɪ.bəˈnet.ɪks/",
+                    "en": "cybernetics"
+                },
+                {
+                    "vi": "tự động hóa",
+                    "example": "Automation will replace many manual jobs.",
+                    "phonetic": "/ˌɔː.təˈmeɪ.ʃən/",
+                    "en": "automation"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?q=80&w=800&auto=format&fit=crop",
+            "title": "Công nghệ & Khoa học - Cấp độ C1",
+            "level": "C1",
+            "topic_id": "tech_science"
+        },
+        "tech_science_C2": {
+            "description": "Từ vựng độ khó C2: IT, Vũ trụ, AI và các phát minh tương lai",
+            "id": "tech_science_C2",
+            "words": [
+                {
+                    "vi": "điểm kỳ dị công nghệ",
+                    "example": "Some fear the technological singularity is near.",
+                    "phonetic": "/ˌsɪŋ.ɡjəˈlær.ə.ti/",
+                    "en": "singularity"
+                },
+                {
+                    "vi": "sự lỗi thời",
+                    "example": "Planned obsolescence forces consumers to buy new phones.",
+                    "phonetic": "/ˌɒb.səˈles.əns/",
+                    "en": "obsolescence"
+                },
+                {
+                    "vi": "có mặt khắp nơi",
+                    "example": "Smartphones have become ubiquitous in modern society.",
+                    "phonetic": "/juːˈbɪk.wɪ.təs/",
+                    "en": "ubiquitous"
+                },
+                {
+                    "vi": "mô hình/hệ điều kiện",
+                    "example": "The discovery caused a paradigm shift in physics.",
+                    "phonetic": "/ˈpær.ə.daɪm/",
+                    "en": "paradigm"
+                },
+                {
+                    "vi": "khám phá",
+                    "example": "Antivirus software uses heuristic analysis to find new threats.",
+                    "phonetic": "/hjʊəˈrɪs.tɪk/",
+                    "en": "heuristic"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1614729939124-032f0b56c9ce?q=80&w=800&auto=format&fit=crop",
+            "title": "Công nghệ & Khoa học - Cấp độ C2",
+            "level": "C2",
+            "topic_id": "tech_science"
+        },
+        "travel_tourism_A1": {
+            "description": "Từ vựng độ khó A1: Hành lý, hải quan, và những chuyến đi",
+            "id": "travel_tourism_A1",
+            "words": [
+                {
+                    "vi": "xe hơi",
+                    "example": "We drove a red car to the park.",
+                    "phonetic": "/kɑːr/",
+                    "en": "car"
+                },
+                {
+                    "vi": "xe buýt",
+                    "example": "I take the bus to school.",
+                    "phonetic": "/bʌs/",
+                    "en": "bus"
+                },
+                {
+                    "vi": "bay",
+                    "example": "Birds can fly in the sky.",
+                    "phonetic": "/flaɪ/",
+                    "en": "fly"
+                },
+                {
+                    "vi": "vé",
+                    "example": "I bought a ticket for the train.",
+                    "phonetic": "/ˈtɪk.ɪt/",
+                    "en": "ticket"
+                },
+                {
+                    "vi": "bản đồ",
+                    "example": "Can you show me the way on the map?",
+                    "phonetic": "/mæp/",
+                    "en": "map"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?q=80&w=800&auto=format&fit=crop",
+            "title": "Du lịch & Khám phá - Cấp độ A1",
+            "level": "A1",
+            "topic_id": "travel_tourism"
+        },
+        "travel_tourism_A2": {
+            "description": "Từ vựng độ khó A2: Hành lý, hải quan, và những chuyến đi",
+            "id": "travel_tourism_A2",
+            "words": [
+                {
+                    "vi": "sân bay",
+                    "example": "We arrived at the airport two hours early.",
+                    "phonetic": "/ˈeə.pɔːt/",
+                    "en": "airport"
+                },
+                {
+                    "vi": "khách sạn",
+                    "example": "We stayed in a nice hotel by the beach.",
+                    "phonetic": "/həʊˈtel/",
+                    "en": "hotel"
+                },
+                {
+                    "vi": "hành lý",
+                    "example": "Please put your luggage in the trunk.",
+                    "phonetic": "/ˈlʌɡ.ɪdʒ/",
+                    "en": "luggage"
+                },
+                {
+                    "vi": "hộ chiếu",
+                    "example": "You need a passport to travel abroad.",
+                    "phonetic": "/ˈpɑːs.pɔːt/",
+                    "en": "passport"
+                },
+                {
+                    "vi": "du khách",
+                    "example": "The museum is full of foreign tourists.",
+                    "phonetic": "/ˈtʊə.rɪst/",
+                    "en": "tourist"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?q=80&w=800&auto=format&fit=crop",
+            "title": "Du lịch & Khám phá - Cấp độ A2",
+            "level": "A2",
+            "topic_id": "travel_tourism"
+        },
+        "travel_tourism_B1": {
+            "description": "Từ vựng độ khó B1: Hành lý, hải quan, và những chuyến đi",
+            "id": "travel_tourism_B1",
+            "words": [
+                {
+                    "vi": "điểm đến",
+                    "example": "Paris is a popular holiday destination.",
+                    "phonetic": "/ˌdes.tɪˈneɪ.ʃən/",
+                    "en": "destination"
+                },
+                {
+                    "vi": "chuyến bay",
+                    "example": "Our flight was delayed by bad weather.",
+                    "phonetic": "/flaɪt/",
+                    "en": "flight"
+                },
+                {
+                    "vi": "hành khách",
+                    "example": "The bus can carry up to 50 passengers.",
+                    "phonetic": "/ˈpæs.ən.dʒər/",
+                    "en": "passenger"
+                },
+                {
+                    "vi": "hải quan",
+                    "example": "It took an hour to get through customs.",
+                    "phonetic": "/ˈkʌs.təmz/",
+                    "en": "customs"
+                },
+                {
+                    "vi": "quà lưu niệm",
+                    "example": "I bought a mug as a souvenir from Rome.",
+                    "phonetic": "/ˌsuː.vənˈɪər/",
+                    "en": "souvenir"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?q=80&w=800&auto=format&fit=crop",
+            "title": "Du lịch & Khám phá - Cấp độ B1",
+            "level": "B1",
+            "topic_id": "travel_tourism"
+        },
+        "travel_tourism_B2": {
+            "description": "Từ vựng độ khó B2: Hành lý, hải quan, và những chuyến đi",
+            "id": "travel_tourism_B2",
+            "words": [
+                {
+                    "vi": "lịch trình",
+                    "example": "We planned a detailed itinerary for our trip.",
+                    "phonetic": "/aɪˈtɪn.ər.ər.i/",
+                    "en": "itinerary"
+                },
+                {
+                    "vi": "chỗ ở",
+                    "example": "The price includes flights and accommodation.",
+                    "phonetic": "/əˌkɒm.əˈdeɪ.ʃən/",
+                    "en": "accommodation"
+                },
+                {
+                    "vi": "cuộc thám hiểm",
+                    "example": "The scientific expedition reached the South Pole.",
+                    "phonetic": "/ˌek.spəˈdɪʃ.ən/",
+                    "en": "expedition"
+                },
+                {
+                    "vi": "thời gian quá cảnh",
+                    "example": "We had a three-hour layover in Dubai.",
+                    "phonetic": "/ˈleɪˌəʊ.vər/",
+                    "en": "layover"
+                },
+                {
+                    "vi": "đẹp như tranh",
+                    "example": "We visited a picturesque village in the mountains.",
+                    "phonetic": "/ˌpɪk.tʃərˈesk/",
+                    "en": "picturesque"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?q=80&w=800&auto=format&fit=crop",
+            "title": "Du lịch & Khám phá - Cấp độ B2",
+            "level": "B2",
+            "topic_id": "travel_tourism"
+        },
+        "travel_tourism_C1": {
+            "description": "Từ vựng độ khó C1: Hành lý, hải quan, và những chuyến đi",
+            "id": "travel_tourism_C1",
+            "words": [
+                {
+                    "vi": "du mục",
+                    "example": "The tribe lived a nomadic lifestyle in the desert.",
+                    "phonetic": "/nəʊˈmæd.ɪk/",
+                    "en": "nomadic"
+                },
+                {
+                    "vi": "chuyến dã ngoại",
+                    "example": "We went on a brief excursion to the coast.",
+                    "phonetic": "/ɪkˈskɜː.ʃən/",
+                    "en": "excursion"
+                },
+                {
+                    "vi": "đặc tính riêng (văn hóa)",
+                    "example": "Bowing is a cultural idiosyncrasy in Japan.",
+                    "phonetic": "/ˌɪd.i.əˈsɪŋ.krə.si/",
+                    "en": "idiosyncrasy"
+                },
+                {
+                    "vi": "thuộc về tỉnh lẻ",
+                    "example": "He enjoys the quiet provincial life.",
+                    "phonetic": "/prəˈvɪn.ʃəl/",
+                    "en": "provincial"
+                },
+                {
+                    "vi": "mang tính quốc tế",
+                    "example": "New York is a highly cosmopolitan city.",
+                    "phonetic": "/ˌkɒz.məˈpɒl.ɪ.tən/",
+                    "en": "cosmopolitan"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?q=80&w=800&auto=format&fit=crop",
+            "title": "Du lịch & Khám phá - Cấp độ C1",
+            "level": "C1",
+            "topic_id": "travel_tourism"
+        },
+        "travel_tourism_C2": {
+            "description": "Từ vựng độ khó C2: Hành lý, hải quan, và những chuyến đi",
+            "id": "travel_tourism_C2",
+            "words": [
+                {
+                    "vi": "nay đây mai đó",
+                    "example": "The itinerant musician traveled from town to town.",
+                    "phonetic": "/aɪˈtɪn.ər.ənt/",
+                    "en": "itinerant"
+                },
+                {
+                    "vi": "chuyến vân du",
+                    "example": "His long peregrination finally brought him home.",
+                    "phonetic": "/ˌper.ə.ɡrɪˈneɪ.ʃən/",
+                    "en": "peregrination"
+                },
+                {
+                    "vi": "thiển cận/địa phương chủ nghĩa",
+                    "example": "They have a very parochial view of global politics.",
+                    "phonetic": "/pəˈrəʊ.ki.əl/",
+                    "en": "parochial"
+                },
+                {
+                    "vi": "kẻ lang thang",
+                    "example": "The old vagabond wandered the streets.",
+                    "phonetic": "/ˈvæɡ.ə.bɒnd/",
+                    "en": "vagabond"
+                },
+                {
+                    "vi": "sự có mặt khắp nơi",
+                    "example": "The ubiquity of fast food chains is alarming.",
+                    "phonetic": "/juːˈbɪk.wɪ.ti/",
+                    "en": "ubiquity"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?q=80&w=800&auto=format&fit=crop",
+            "title": "Du lịch & Khám phá - Cấp độ C2",
+            "level": "C2",
+            "topic_id": "travel_tourism"
+        },
+        "work_business_A1": {
+            "description": "Từ vựng độ khó A1: Từ vựng chốn công sở, thương mại và khởi nghiệp",
+            "id": "work_business_A1",
+            "words": [
+                {
+                    "vi": "công việc",
+                    "example": "I have a new job at the bank.",
+                    "phonetic": "/dʒɒb/",
+                    "en": "job"
+                },
+                {
+                    "vi": "sếp",
+                    "example": "My boss is very friendly.",
+                    "phonetic": "/bɒs/",
+                    "en": "boss"
+                },
+                {
+                    "vi": "văn phòng",
+                    "example": "She works in a big office.",
+                    "phonetic": "/ˈɒf.ɪs/",
+                    "en": "office"
+                },
+                {
+                    "vi": "tiền bạc",
+                    "example": "We need money to buy food.",
+                    "phonetic": "/ˈmʌn.i/",
+                    "en": "money"
+                },
+                {
+                    "vi": "công nhân",
+                    "example": "The factory hired many new workers.",
+                    "phonetic": "/ˈwɜː.kər/",
+                    "en": "worker"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618044733300-9472054094ee?q=80&w=800&auto=format&fit=crop",
+            "title": "Công việc & Kinh doanh - Cấp độ A1",
+            "level": "A1",
+            "topic_id": "work_business"
+        },
+        "work_business_A2": {
+            "description": "Từ vựng độ khó A2: Từ vựng chốn công sở, thương mại và khởi nghiệp",
+            "id": "work_business_A2",
+            "words": [
+                {
+                    "vi": "tiền lương",
+                    "example": "He earns a high salary.",
+                    "phonetic": "/ˈsæl.ər.i/",
+                    "en": "salary"
+                },
+                {
+                    "vi": "đồng nghiệp",
+                    "example": "I went to lunch with a colleague.",
+                    "phonetic": "/ˈkɒl.iːɡ/",
+                    "en": "colleague"
+                },
+                {
+                    "vi": "quản lý",
+                    "example": "The manager organized a team meeting.",
+                    "phonetic": "/ˈmæn.ɪ.dʒər/",
+                    "en": "manager"
+                },
+                {
+                    "vi": "cuộc họp",
+                    "example": "We have a meeting at 2 PM.",
+                    "phonetic": "/ˈmiː.tɪŋ/",
+                    "en": "meeting"
+                },
+                {
+                    "vi": "khách hàng",
+                    "example": "The client was happy with our service.",
+                    "phonetic": "/ˈklaɪ.ənt/",
+                    "en": "client"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618044733300-9472054094ee?q=80&w=800&auto=format&fit=crop",
+            "title": "Công việc & Kinh doanh - Cấp độ A2",
+            "level": "A2",
+            "topic_id": "work_business"
+        },
+        "work_business_B1": {
+            "description": "Từ vựng độ khó B1: Từ vựng chốn công sở, thương mại và khởi nghiệp",
+            "id": "work_business_B1",
+            "words": [
+                {
+                    "vi": "sự thăng chức",
+                    "example": "She worked hard to get a promotion.",
+                    "phonetic": "/prəˈməʊ.ʃən/",
+                    "en": "promotion"
+                },
+                {
+                    "vi": "phỏng vấn",
+                    "example": "I am preparing for a job interview tomorrow.",
+                    "phonetic": "/ˈɪn.tə.vjuː/",
+                    "en": "interview"
+                },
+                {
+                    "vi": "hợp đồng",
+                    "example": "Please sign the contract before Friday.",
+                    "phonetic": "/ˈkɒn.trækt/",
+                    "en": "contract"
+                },
+                {
+                    "vi": "lợi nhuận",
+                    "example": "The company made a huge profit this year.",
+                    "phonetic": "/ˈprɒf.ɪt/",
+                    "en": "profit"
+                },
+                {
+                    "vi": "ngành công nghiệp",
+                    "example": "The tech industry is growing rapidly.",
+                    "phonetic": "/ˈɪn.də.stri/",
+                    "en": "industry"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618044733300-9472054094ee?q=80&w=800&auto=format&fit=crop",
+            "title": "Công việc & Kinh doanh - Cấp độ B1",
+            "level": "B1",
+            "topic_id": "work_business"
+        },
+        "work_business_B2": {
+            "description": "Từ vựng độ khó B2: Từ vựng chốn công sở, thương mại và khởi nghiệp",
+            "id": "work_business_B2",
+            "words": [
+                {
+                    "vi": "doanh nhân",
+                    "example": "The successful entrepreneur shared his story.",
+                    "phonetic": "/ˌɒn.trə.prəˈnɜːr/",
+                    "en": "entrepreneur"
+                },
+                {
+                    "vi": "thuộc đoàn thể",
+                    "example": "She enjoys the corporate culture here.",
+                    "phonetic": "/ˈkɔː.pər.ət/",
+                    "en": "corporate"
+                },
+                {
+                    "vi": "doanh thu",
+                    "example": "The new product boosted our total revenue.",
+                    "phonetic": "/ˈrev.ən.juː/",
+                    "en": "revenue"
+                },
+                {
+                    "vi": "đàm phán",
+                    "example": "We need to negotiate a better deal.",
+                    "phonetic": "/nəˈɡəʊ.ʃi.eɪt/",
+                    "en": "negotiate"
+                },
+                {
+                    "vi": "phá sản",
+                    "example": "The small business is facing bankruptcy.",
+                    "phonetic": "/ˈbæŋ.krəpt.si/",
+                    "en": "bankruptcy"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618044733300-9472054094ee?q=80&w=800&auto=format&fit=crop",
+            "title": "Công việc & Kinh doanh - Cấp độ B2",
+            "level": "B2",
+            "topic_id": "work_business"
+        },
+        "work_business_C1": {
+            "description": "Từ vựng độ khó C1: Từ vựng chốn công sở, thương mại và khởi nghiệp",
+            "id": "work_business_C1",
+            "words": [
+                {
+                    "vi": "sinh lời nhiều",
+                    "example": "He gave up a lucrative career in law.",
+                    "phonetic": "/ˈluː.krə.tɪv/",
+                    "en": "lucrative"
+                },
+                {
+                    "vi": "sự mua lại/sát nhập",
+                    "example": "The acquisition of the rival firm was successful.",
+                    "phonetic": "/ˌæk.wɪˈzɪʃ.ən/",
+                    "en": "acquisition"
+                },
+                {
+                    "vi": "bên có quyền lợi liên quan",
+                    "example": "All stakeholders must agree on the new policy.",
+                    "phonetic": "/ˈsteɪkˌhəʊl.dər/",
+                    "en": "stakeholder"
+                },
+                {
+                    "vi": "ủy quyền",
+                    "example": "A good leader knows how to delegate tasks.",
+                    "phonetic": "/ˈdel.ɪ.ɡət/",
+                    "en": "delegate"
+                },
+                {
+                    "vi": "sự độc quyền",
+                    "example": "The government aims to break the company's monopoly.",
+                    "phonetic": "/məˈnɒp.əl.i/",
+                    "en": "monopoly"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618044733300-9472054094ee?q=80&w=800&auto=format&fit=crop",
+            "title": "Công việc & Kinh doanh - Cấp độ C1",
+            "level": "C1",
+            "topic_id": "work_business"
+        },
+        "work_business_C2": {
+            "description": "Từ vựng độ khó C2: Từ vựng chốn công sở, thương mại và khởi nghiệp",
+            "id": "work_business_C2",
+            "words": [
+                {
+                    "vi": "thù lao",
+                    "example": "They demanded adequate remuneration for their work.",
+                    "phonetic": "/rɪˌmjuː.nəˈreɪ.ʃən/",
+                    "en": "remuneration"
+                },
+                {
+                    "vi": "tập đoàn đa ngành",
+                    "example": "The media conglomerate owns several TV stations.",
+                    "phonetic": "/kənˈɡlɒm.ər.ət/",
+                    "en": "conglomerate"
+                },
+                {
+                    "vi": "tình trạng con ông cháu cha",
+                    "example": "He was accused of nepotism when he hired his nephew.",
+                    "phonetic": "/ˈnep.ə.tɪ.zəm/",
+                    "en": "nepotism"
+                },
+                {
+                    "vi": "tác dụng hợp lực",
+                    "example": "The merger created valuable synergy between the teams.",
+                    "phonetic": "/ˈsɪn.ə.dʒi/",
+                    "en": "synergy"
+                },
+                {
+                    "vi": "chính sách tự do kinh doanh",
+                    "example": "A laissez-faire economic policy encourages free trade.",
+                    "phonetic": "/ˌles.eɪˈfeər/",
+                    "en": "laissez-faire"
+                }
+            ],
+            "image_url": "https://images.unsplash.com/photo-1618044733300-9472054094ee?q=80&w=800&auto=format&fit=crop",
+            "title": "Công việc & Kinh doanh - Cấp độ C2",
+            "level": "C2",
+            "topic_id": "work_business"
+        }
+    },
+    "question_bank": {
+        "q_001": {
+            "difficulty_level": "",
+            "content": "",
+            "correct_answer": "",
+            "options": [
+                ""
+            ],
+            "category": ""
+        }
+    },
+    "quiz_history": {
+        "0CBOzcRNHR7kNNZNo07T": {
+            "created_at": "2026-03-15T02:12:34.463000+00:00",
+            "earned_points": 958,
+            "total_questions": 5,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Small",
+                    "is_correct": true,
+                    "correct_answer": "Small",
+                    "question": "What is the opposite of 'big'?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "a",
+                    "is_correct": true,
+                    "correct_answer": "a",
+                    "question": "Type the missing word: I have ___ dog."
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "Maria",
+                    "is_correct": true,
+                    "correct_answer": "Maria",
+                    "question": "Listen to the audio and answer: What is her name?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Okay",
+                    "is_correct": true,
+                    "correct_answer": "Okay",
+                    "question": "Which word means 'yes'?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "is",
+                    "is_correct": false,
+                    "correct_answer": "am",
+                    "question": "Type the missing word: I ___ from Spain."
+                }
+            ],
+            "correct_answers": 4,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 80
+        },
+        "22igLN9k55cdLJ5u0V1K": {
+            "created_at": "2026-04-26T04:49:36.589000+00:00",
+            "earned_points": 1736,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "screen",
+                    "is_correct": false,
+                    "correct_answer": "camera",
+                    "question": "My new smartphone has a great ____. I can take amazing pictures and videos with it."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "concert",
+                    "is_correct": true,
+                    "correct_answer": "concert",
+                    "question": "My favorite rock band is playing a live ___ next month. I already bought my tickets because I don't want to miss it! (Hint: starts with c)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "stadium",
+                    "is_correct": true,
+                    "correct_answer": "stadium",
+                    "question": "Listen to the word and type it correctly."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "computer",
+                    "is_correct": false,
+                    "correct_answer": "team",
+                    "question": "Do you prefer to play ____ games or watch them on TV?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "laptop",
+                    "is_correct": true,
+                    "correct_answer": "laptop",
+                    "question": "I always use my ___ to search for information online and watch videos. It's very portable and lightweight. (Hint: starts with l)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "guitar",
+                    "is_correct": true,
+                    "correct_answer": "guitar",
+                    "question": "Listen to the word and type it correctly."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "music",
+                    "is_correct": true,
+                    "correct_answer": "music",
+                    "question": "Many people use ____ apps to stream their favorite songs and create playlists."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "no",
+                    "is_correct": false,
+                    "correct_answer": "warm-up",
+                    "question": "Before you start any difficult exercise, it's important to do a proper ____ to prepare your muscles and prevent injury. (Hint: starts with w)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "website",
+                    "is_correct": true,
+                    "correct_answer": "website",
+                    "question": "Listen to the word and type it correctly."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "support",
+                    "is_correct": true,
+                    "correct_answer": "support",
+                    "question": "During the football match, the fans sang loudly to ____ their team."
+                }
+            ],
+            "correct_answers": 7,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 87
+        },
+        "3LoeydsVsQiDa2ChmwZ1": {
+            "created_at": "2026-03-14T17:59:49.950000+00:00",
+            "earned_points": 778,
+            "total_questions": 5,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "your",
+                    "is_correct": true,
+                    "correct_answer": "your",
+                    "question": "Hello. My name is Anna. What is ____ name?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "are",
+                    "is_correct": true,
+                    "correct_answer": "are",
+                    "question": "Type the missing word: They ____ happy."
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "I have two apples",
+                    "is_correct": false,
+                    "correct_answer": "Two",
+                    "question": "Listen to the audio and answer: How many apples do I have?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Bird",
+                    "is_correct": false,
+                    "correct_answer": "Dog",
+                    "question": "Which animal says 'Woof Woof'?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "on",
+                    "is_correct": true,
+                    "correct_answer": "on",
+                    "question": "Type the missing word: The book is ____ the table."
+                }
+            ],
+            "correct_answers": 3,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 68
+        },
+        "5WKQ4lqmtQUBOzwL8mQN": {
+            "created_at": "2026-03-20T15:08:34.851000+00:00",
+            "earned_points": 832,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "a song",
+                    "is_correct": true,
+                    "correct_answer": "a song",
+                    "question": "My favorite singer released a new song last week. It's very catchy and I listen to it every day. What did the singer release?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "applications",
+                    "is_correct": false,
+                    "correct_answer": "apps",
+                    "question": "My new smartphone has many useful ___. I use them for photos, communication, and even checking the weather. (Hint: starts with a)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "teen",
+                    "is_correct": false,
+                    "correct_answer": "team",
+                    "question": "Listen and type the word you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "goal",
+                    "is_correct": true,
+                    "correct_answer": "goal",
+                    "question": "In football, players try to kick the ball into the opponent's ___ to score points."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "game",
+                    "is_correct": false,
+                    "correct_answer": "guitar",
+                    "question": "She loves to play the ___. Every evening, she practices for an hour, creating beautiful melodies. (Hint: starts with g)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "internet",
+                    "is_correct": true,
+                    "correct_answer": "internet",
+                    "question": "Listen and type the word you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "a computer",
+                    "is_correct": true,
+                    "correct_answer": "a computer",
+                    "question": "You can use this device to send emails, browse websites, and play online games. It's very common in offices and homes."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "play",
+                    "is_correct": false,
+                    "correct_answer": "player",
+                    "question": "My favorite football ___ scored three goals in the last match. He is very talented and helps his team win. (Hint: starts with p)"
+                }
+            ],
+            "correct_answers": 4,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 120
+        },
+        "7HbNwfMJRH1DhCwSSxuI": {
+            "created_at": "2026-03-20T07:11:57.703000+00:00",
+            "earned_points": 612,
+            "total_questions": 5,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Cats",
+                    "is_correct": true,
+                    "correct_answer": "Cats",
+                    "question": "What is the plural form of 'cat'?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "no",
+                    "is_correct": false,
+                    "correct_answer": "apple",
+                    "question": "Type the missing word: I like to eat a big, red ____."
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "Anna",
+                    "is_correct": false,
+                    "correct_answer": "Lily",
+                    "question": "Listen to the audio and answer: What is the girl's name?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Blue",
+                    "is_correct": true,
+                    "correct_answer": "Blue",
+                    "question": "Which of these is a color?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "person",
+                    "is_correct": false,
+                    "correct_answer": "cook",
+                    "question": "Type the missing word: My mother is a good ____."
+                }
+            ],
+            "correct_answers": 2,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 38
+        },
+        "8MJZgKkVbEBZshLvNlHj": {
+            "created_at": "2026-03-05T08:19:05.731000+00:00",
+            "earned_points": 660,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 9
+        },
+        "9Ey8dNx9vl5ayX1hSvlN": {
+            "created_at": "2026-05-09T08:30:37.047000+00:00",
+            "earned_points": 10,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "ticket",
+                    "is_correct": true,
+                    "correct_answer": "ticket",
+                    "question": "My favorite band is playing a concert next month. I really want to buy a _____ to go and see them live."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "gdgds",
+                    "is_correct": false,
+                    "correct_answer": "smartphone",
+                    "question": "Many people use a small portable device to make phone calls, send messages, and browse the internet. This popular electronic device is called a _____. (Hint: starts with s)"
+                }
+            ],
+            "correct_answers": 1,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 120
+        },
+        "9OWM7D0r7ViCLqI7sSmn": {
+            "created_at": "2026-03-20T08:02:05.248000+00:00",
+            "earned_points": 1772,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "at six o'clock",
+                    "is_correct": true,
+                    "correct_answer": "at six o'clock",
+                    "question": "What time do you usually wake up?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "funny",
+                    "is_correct": true,
+                    "correct_answer": "funny",
+                    "question": "My friend Sarah is very ___. She loves telling jokes and always makes everyone laugh at parties. (Hint: starts with f)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "eight",
+                    "is_correct": false,
+                    "correct_answer": "thirteen",
+                    "question": "Listen and type the number you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "are playing",
+                    "is_correct": true,
+                    "correct_answer": "are playing",
+                    "question": "Look! They _______ football in the park right now."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "supermarket",
+                    "is_correct": true,
+                    "correct_answer": "supermarket",
+                    "question": "I need to buy some bread and milk. I think I will go to the ___ after work. (Hint: starts with s)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "not",
+                    "is_correct": false,
+                    "correct_answer": "speak",
+                    "question": "Listen and type the verb you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "went",
+                    "is_correct": true,
+                    "correct_answer": "went",
+                    "question": "Yesterday, I _______ to the cinema with my sister."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "going",
+                    "is_correct": true,
+                    "correct_answer": "going",
+                    "question": "Next summer, my family and I are ___ to visit my grandparents who live in another city. We are very excited! (Hint: starts with g)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "no",
+                    "is_correct": false,
+                    "correct_answer": "umbrella",
+                    "question": "Listen and type the word for the object."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "on",
+                    "is_correct": true,
+                    "correct_answer": "on",
+                    "question": "The book is _______ the table, next to the lamp."
+                }
+            ],
+            "correct_answers": 7,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 75
+        },
+        "AghQvXzMpJERONUQcsiq": {
+            "created_at": "2026-03-06T15:56:42.718000+00:00",
+            "earned_points": 664,
+            "total_questions": 3,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "bright",
+                    "is_correct": true,
+                    "correct_answer": "bright",
+                    "question": "The neon lights of the cyberpunk city are extremely ___."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "persistent",
+                    "is_correct": true,
+                    "correct_answer": "persistent",
+                    "question": "He was very ___ in his effort to learn English. (Hint: starts with 'p' and means continuing firmly)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "hynotic",
+                    "is_correct": false,
+                    "correct_answer": "hypnotic",
+                    "question": "Listen to the audio and type the word you hear."
+                }
+            ],
+            "correct_answers": 2,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 17
+        },
+        "EXW9Dtth2YrSijlOyyW2": {
+            "created_at": "2026-03-07T15:27:19.633000+00:00",
+            "earned_points": 544,
+            "total_questions": 3,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "bright",
+                    "is_correct": true,
+                    "correct_answer": "bright",
+                    "question": "The neon lights of the cyberpunk city are extremely ___."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "persistent",
+                    "is_correct": true,
+                    "correct_answer": "persistent",
+                    "question": "He was very ___ in his effort to learn English. (Hint: starts with 'p' and means continuing firmly)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "",
+                    "is_correct": false,
+                    "correct_answer": "hypnotic",
+                    "question": "Listen to the audio and type the word you hear."
+                }
+            ],
+            "correct_answers": 2,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 46
+        },
+        "IhngxAqpMCIN3caAFng2": {
+            "created_at": "2026-03-15T07:59:59.710000+00:00",
+            "earned_points": 1260,
+            "total_questions": 5,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Hello",
+                    "is_correct": true,
+                    "correct_answer": "Hello",
+                    "question": "What do you say when you meet someone for the first time?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "is",
+                    "is_correct": true,
+                    "correct_answer": "is",
+                    "question": "Type the missing word: My name ___ Anna."
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "three",
+                    "is_correct": true,
+                    "correct_answer": "Three",
+                    "question": "Listen to the audio and answer: How many books does he have?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Cat",
+                    "is_correct": false,
+                    "correct_answer": "Dog",
+                    "question": "Which animal says 'woof woof'?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "am",
+                    "is_correct": true,
+                    "correct_answer": "am",
+                    "question": "Type the missing word: I ___ a student."
+                }
+            ],
+            "correct_answers": 4,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 24
+        },
+        "JYD4CF92xenFNfPu287X": {
+            "created_at": "2026-03-05T08:36:55.565000+00:00",
+            "earned_points": 338,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 6
+        },
+        "LLpKLIE932w2rVvUZZ2A": {
+            "created_at": "2026-04-27T08:18:12.320000+00:00",
+            "earned_points": 1266,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "on",
+                    "is_correct": false,
+                    "correct_answer": "in",
+                    "question": "What do you usually do ___ your free time on weekends?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "funny",
+                    "is_correct": true,
+                    "correct_answer": "funny",
+                    "question": "My grandmother is very ___. She always tells interesting stories about her youth and makes us laugh. (Hint: starts with f)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "book",
+                    "is_correct": true,
+                    "correct_answer": "book",
+                    "question": "Listen and type the word you hear:"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "hot",
+                    "is_correct": true,
+                    "correct_answer": "hot",
+                    "question": "In summer, the weather is usually ___ and sunny."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "beautiful",
+                    "is_correct": true,
+                    "correct_answer": "beautiful",
+                    "question": "The new park in the city center is very ___. Many people go there to relax and enjoy nature. (Hint: starts with b)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "word",
+                    "is_correct": false,
+                    "correct_answer": "walk",
+                    "question": "Listen and type the word you hear:"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "soup",
+                    "is_correct": false,
+                    "correct_answer": "cereal",
+                    "question": "For breakfast, I like to eat ___ with milk and some fruit."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "read",
+                    "is_correct": true,
+                    "correct_answer": "read",
+                    "question": "Every evening, after dinner, I like to ___ a good book before I go to sleep. It helps me relax. (Hint: starts with r)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "hello how are you",
+                    "is_correct": false,
+                    "correct_answer": "Hello, how are you?",
+                    "question": "Listen and type the phrase you hear:"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "in",
+                    "is_correct": false,
+                    "correct_answer": "at",
+                    "question": "My sister works as a teacher ___ a primary school."
+                }
+            ],
+            "correct_answers": 5,
+            "user_id": "ZZbPuOZJJlUadyqRv2So2ZCn1Gt2",
+            "time_taken": 102
+        },
+        "LdJqfDJHE2MX8DEoqGMm": {
+            "created_at": "2026-03-15T07:30:00.478000+00:00",
+            "earned_points": 1248,
+            "total_questions": 5,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Cold",
+                    "is_correct": true,
+                    "correct_answer": "Cold",
+                    "question": "What is the opposite of 'hot'?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "is",
+                    "is_correct": true,
+                    "correct_answer": "is",
+                    "question": "Type the missing word: She ___ a student."
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "red",
+                    "is_correct": false,
+                    "correct_answer": "Blue and red",
+                    "question": "Listen to the audio and answer: What color is the ball?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Apple",
+                    "is_correct": true,
+                    "correct_answer": "Apple",
+                    "question": "Which of these is a fruit?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "a",
+                    "is_correct": true,
+                    "correct_answer": "a",
+                    "question": "Type the missing word: I have ___ cat."
+                }
+            ],
+            "correct_answers": 4,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 27
+        },
+        "PCGiRuwGWdt5vWlMXlNo": {
+            "correct_answers": 1,
+            "earned_points": 338,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "created_at": "2026-03-06T15:40:57.090000+00:00",
+            "total_questions": 3,
+            "time_taken": 29
+        },
+        "QWX4GhgMVZ47NhO2P9B9": {
+            "created_at": "2026-05-06T05:28:40.418000+00:00",
+            "earned_points": 836,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "camera",
+                    "is_correct": true,
+                    "correct_answer": "camera",
+                    "question": "My new smartphone has a great _____. I can take amazing photos of my favorite bands at concerts."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "guitar",
+                    "is_correct": false,
+                    "correct_answer": "genre",
+                    "question": "After a long day of coding, listening to my favorite rock ___ helps me relax. I love the guitar solos and strong vocals. (Hint: starts with g)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "hhdh",
+                    "is_correct": false,
+                    "correct_answer": "stadium",
+                    "question": "Listen to the word and type what you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "connect",
+                    "is_correct": true,
+                    "correct_answer": "connect",
+                    "question": "To watch the football match live, I need to _____ my laptop to the Wi-Fi."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "voice",
+                    "is_correct": false,
+                    "correct_answer": "vocals",
+                    "question": "The singer's voice was incredible during the live concert last night. Her powerful ___ filled the entire hall and gave me chills. (Hint: starts with v)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "hhfhhf",
+                    "is_correct": false,
+                    "correct_answer": "download",
+                    "question": "Listen to the word and type what you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "team",
+                    "is_correct": false,
+                    "correct_answer": "player",
+                    "question": "My favorite football _____ scored two goals in the last game. He is very fast and skilled."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "kjfhdskjhf",
+                    "is_correct": false,
+                    "correct_answer": "headphones",
+                    "question": "I bought a new pair of wireless ___ so I can listen to music while I'm exercising at the gym without any cables. (Hint: starts with h)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "kfjhdskjh",
+                    "is_correct": false,
+                    "correct_answer": "melody",
+                    "question": "Listen to the word and type what you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "listen",
+                    "is_correct": true,
+                    "correct_answer": "listen",
+                    "question": "Before a big game, many athletes like to _____ to energetic music to get motivated."
+                }
+            ],
+            "correct_answers": 3,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 56
+        },
+        "RiprlMhm6Ilxft91qoaz": {
+            "created_at": "2026-03-21T16:58:27.622000+00:00",
+            "earned_points": 296,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "screen",
+                    "is_correct": true,
+                    "correct_answer": "screen",
+                    "question": "My new smartphone has a very clear ____. I can see all my photos and videos with bright colors."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "m",
+                    "is_correct": false,
+                    "correct_answer": "musician",
+                    "question": "My friend Sarah loves to sing and play the guitar. She wants to be a famous ____ in a band one day and perform for many people. (Hint: starts with m)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "no",
+                    "is_correct": false,
+                    "correct_answer": "match",
+                    "question": "Listen to the word and type what you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "football",
+                    "is_correct": false,
+                    "correct_answer": "basketball",
+                    "question": "Which sport uses a ball and a net, and players throw the ball into the net to score points?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "m",
+                    "is_correct": false,
+                    "correct_answer": "restart",
+                    "question": "My computer is running very slowly today, and some programs are not responding. I think I need to ____ it to make it work better again. (Hint: starts with r)"
+                }
+            ],
+            "correct_answers": 1,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 120
+        },
+        "TYOpw6hths4v0EHzpoqh": {
+            "created_at": "2026-05-09T08:37:54.392000+00:00",
+            "earned_points": 0,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "listen",
+                    "is_correct": false,
+                    "correct_answer": "listen to",
+                    "question": "My favorite band plays rock music. They have a new album, and I really want to ___ it."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "fdsfds",
+                    "is_correct": false,
+                    "correct_answer": "phone",
+                    "question": "I always use my smart ___ to check social media, send messages to my friends, and take photos. It's a very useful device for communicating and entertainment. (Hint: starts with p)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "fdsfd",
+                    "is_correct": false,
+                    "correct_answer": "Team",
+                    "question": "Listen to the word and type it correctly."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "runs very",
+                    "is_correct": false,
+                    "correct_answer": "runs",
+                    "question": "My computer is very old. It often ___ slowly when I try to open many programs at once, making my work difficult."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "fdsdf",
+                    "is_correct": false,
+                    "correct_answer": "concert",
+                    "question": "Last night, I went to a ___ to see my favorite singer perform live. The atmosphere was amazing and everyone was singing along to the songs. (Hint: starts with c)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "fdsfds",
+                    "is_correct": false,
+                    "correct_answer": "Internet",
+                    "question": "Listen to the word and type it correctly."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "match",
+                    "is_correct": false,
+                    "correct_answer": "team",
+                    "question": "Tomorrow, my favorite football ___ will play against a team from another city in a very important competition. I hope they win!"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "fdsf",
+                    "is_correct": false,
+                    "correct_answer": "games",
+                    "question": "My friend loves playing video ___ on his new console. He spends hours trying to beat his high scores and compete with others online in different virtual worlds. (Hint: starts with g)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "fdsfds",
+                    "is_correct": false,
+                    "correct_answer": "Guitar",
+                    "question": "Listen to the word and type it correctly."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "walk",
+                    "is_correct": false,
+                    "correct_answer": "run",
+                    "question": "When I go for a ___ in the park, I always listen to fast-paced music on my headphones to keep me motivated and push my limits."
+                }
+            ],
+            "correct_answers": 0,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 22
+        },
+        "TyuQX4Tr8WmrlHaxRDwD": {
+            "created_at": "2026-03-21T17:17:21.982000+00:00",
+            "earned_points": 916,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "screen",
+                    "is_correct": true,
+                    "correct_answer": "screen",
+                    "question": "My new smartphone has a great _____. I can watch videos and play games with clear pictures on it."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "singer",
+                    "is_correct": true,
+                    "correct_answer": "singer",
+                    "question": "Maria loves to sing. She practices every day because she wants to be a famous ___. She hopes to perform in big concerts one day. (Hint: starts with s)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "mmm",
+                    "is_correct": false,
+                    "correct_answer": "Score",
+                    "question": "Listen and type the word you hear related to sports."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "delete",
+                    "is_correct": false,
+                    "correct_answer": "send",
+                    "question": "To send an email with your computer, you need to click the '_____' button. It often looks like a small paper airplane."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "ttt",
+                    "is_correct": false,
+                    "correct_answer": "tired",
+                    "question": "After a long football match, the players were very ___. They needed to drink a lot of water and rest for a long time. (Hint: starts with t)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "dđ",
+                    "is_correct": false,
+                    "correct_answer": "Play music",
+                    "question": "Listen and type the phrase you hear about playing music."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "oven",
+                    "is_correct": false,
+                    "correct_answer": "headphones",
+                    "question": "Many people use their _____ to listen to music and watch videos on their phones when they travel on a bus or train."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "d",
+                    "is_correct": false,
+                    "correct_answer": "gym",
+                    "question": "Every Sunday, my friends and I go to the ___ to play basketball together. It's a great place for sports. (Hint: starts with g)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "computer",
+                    "is_correct": true,
+                    "correct_answer": "Computer",
+                    "question": "Listen and type the word you hear, which is a common technology device."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "make",
+                    "is_correct": false,
+                    "correct_answer": "play",
+                    "question": "The rock band will _____ a concert in the big stadium next month. I already bought tickets!"
+                }
+            ],
+            "correct_answers": 3,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 43
+        },
+        "UGevGpBGQe3lJjizPv7R": {
+            "created_at": "2026-03-20T06:23:05.500000+00:00",
+            "earned_points": 1244,
+            "total_questions": 5,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Apple",
+                    "is_correct": true,
+                    "correct_answer": "Apple",
+                    "question": "Which of these is a fruit?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "am",
+                    "is_correct": true,
+                    "correct_answer": "am",
+                    "question": "Type the missing word: I ___ a student."
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "John",
+                    "is_correct": false,
+                    "correct_answer": "Alex",
+                    "question": "Listen to the audio and answer: What is the boy's name?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Small",
+                    "is_correct": true,
+                    "correct_answer": "Small",
+                    "question": "What is the opposite of 'big'?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "days",
+                    "is_correct": true,
+                    "correct_answer": "days",
+                    "question": "Type the missing word: There are seven ___ in a week."
+                }
+            ],
+            "correct_answers": 4,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 28
+        },
+        "UinK0r7hPwtQD3LbODxx": {
+            "created_at": "2026-03-20T10:25:16.332000+00:00",
+            "earned_points": 1768,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "do",
+                    "is_correct": true,
+                    "correct_answer": "do",
+                    "question": "What ___ you usually do on Saturdays?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "excited",
+                    "is_correct": false,
+                    "correct_answer": "energetic",
+                    "question": "I always feel very ___ when I wake up early on a sunny morning because I have a lot of energy for the day. (Hint: starts with e)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "travel",
+                    "is_correct": true,
+                    "correct_answer": "Travel",
+                    "question": "Listen and type the word you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "on",
+                    "is_correct": true,
+                    "correct_answer": "on",
+                    "question": "The cat is sleeping ___ the sofa, right next to the window."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "coffee",
+                    "is_correct": true,
+                    "correct_answer": "coffee",
+                    "question": "Every morning, I like to drink a cup of hot ___, usually with milk and a little sugar, to start my day. (Hint: starts with c)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "read book",
+                    "is_correct": false,
+                    "correct_answer": "I like to read books.",
+                    "question": "Listen and type the phrase you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "went",
+                    "is_correct": true,
+                    "correct_answer": "went",
+                    "question": "Yesterday, they ___ to the park and played football for two hours."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "buy",
+                    "is_correct": true,
+                    "correct_answer": "buy",
+                    "question": "My little brother loves to ___ new toys. He usually asks for a big robot or a car for his birthday. (Hint: starts with b)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "delicious",
+                    "is_correct": true,
+                    "correct_answer": "Delicious",
+                    "question": "Listen and type the word you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "is going to",
+                    "is_correct": true,
+                    "correct_answer": "is going to",
+                    "question": "Look at those dark clouds! It ___ rain soon."
+                }
+            ],
+            "correct_answers": 8,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 95
+        },
+        "VOJAnUBxQeFkLEDQnppU": {
+            "created_at": "2026-03-14T17:50:20.565000+00:00",
+            "earned_points": 0,
+            "total_questions": 5,
+            "quiz_details": [],
+            "correct_answers": 0,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 120
+        },
+        "XnzEXSrzzx47SFIWY0mp": {
+            "created_at": "2026-05-09T23:52:33.177000+00:00",
+            "earned_points": 90,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "go",
+                    "is_correct": true,
+                    "correct_answer": "go",
+                    "question": "My friends and I usually ___ to the park on Saturdays to play football and have a picnic."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "ss",
+                    "is_correct": false,
+                    "correct_answer": "summer",
+                    "question": "My favorite season is ___. I love when the weather is warm and sunny, and I can go to the beach. (Hint: starts with s)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "coffee",
+                    "is_correct": true,
+                    "correct_answer": "Coffee",
+                    "question": "Listen and type the word you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "explore",
+                    "is_correct": true,
+                    "correct_answer": "explore",
+                    "question": "When I travel to a new country, I always try to ___ the local food and visit interesting places."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "eat",
+                    "is_correct": true,
+                    "correct_answer": "eat",
+                    "question": "Every morning, before I go to work, I always ___ a big breakfast to have energy for the day. (Hint: starts with e)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "family",
+                    "is_correct": true,
+                    "correct_answer": "Family",
+                    "question": "Listen and type the word you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "read",
+                    "is_correct": true,
+                    "correct_answer": "read",
+                    "question": "In my free time, I really enjoy to ___ books about history and science. It's a great way to learn new things."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "helpful",
+                    "is_correct": true,
+                    "correct_answer": "helpful",
+                    "question": "My best friend is a very kind and ___ person. She always helps her friends and listens to their problems. (Hint: starts with h)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "music",
+                    "is_correct": true,
+                    "correct_answer": "Music",
+                    "question": "Listen and type the word you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "make",
+                    "is_correct": true,
+                    "correct_answer": "make",
+                    "question": "For my birthday party next month, I want to ___ a big cake and invite all my friends."
+                }
+            ],
+            "correct_answers": 9,
+            "user_id": "Iurq8DX4hdPyqPxoENAYFqJn1xx2",
+            "time_taken": 48
+        },
+        "ZBiPJtiWqytz0vmGu8hS": {
+            "correct_answers": 0,
+            "earned_points": 0,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "created_at": "2026-03-05T08:44:53.474000+00:00",
+            "total_questions": 3,
+            "time_taken": 6
+        },
+        "ZO4IZSpKeMgi4i706rIQ": {
+            "correct_answers": 3,
+            "earned_points": 988,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "created_at": "2026-03-05T08:45:24.458000+00:00",
+            "total_questions": 3,
+            "time_taken": 10
+        },
+        "dtcKzqdk6VOTR60Tiw2a": {
+            "correct_answers": 1,
+            "earned_points": 338,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "created_at": "2026-03-06T15:40:54.877000+00:00",
+            "total_questions": 3,
+            "time_taken": 29
+        },
+        "eAEQfUq6ShKbeg81uFqE": {
+            "created_at": "2026-03-05T08:36:57.193000+00:00",
+            "earned_points": 338,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 6
+        },
+        "eGIma2nyPQuLzDZg9qG8": {
+            "created_at": "2026-04-11T15:25:19.819000+00:00",
+            "earned_points": 1500,
+            "total_questions": 20,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "entrance",
+                    "is_correct": true,
+                    "correct_answer": "entrance",
+                    "question": "Từ nào có nghĩa là \"cổng vào\"?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "inform",
+                    "is_correct": true,
+                    "correct_answer": "inform",
+                    "question": "Từ nào có nghĩa là \"thông báo\"?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "cộng thêm",
+                    "is_correct": true,
+                    "correct_answer": "cộng thêm",
+                    "question": "Nghĩa của từ \"plus\" là gì?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "scary",
+                    "is_correct": true,
+                    "correct_answer": "scary",
+                    "question": "Từ nào có nghĩa là \"đáng sợ\"?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "tiêu cực",
+                    "is_correct": true,
+                    "correct_answer": "tiêu cực",
+                    "question": "Nghĩa của từ \"negative\" là gì?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "boyfriend",
+                    "is_correct": true,
+                    "correct_answer": "boyfriend",
+                    "question": "Từ nào có nghĩa là \"bạn trai\"?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "thời tiết",
+                    "is_correct": true,
+                    "correct_answer": "thời tiết",
+                    "question": "Nghĩa của từ \"weather\" là gì?"
+                },
+                {
+                    "type": "listening_fill_blank",
+                    "user_answer": "width",
+                    "is_correct": true,
+                    "correct_answer": "width",
+                    "question": "Nghe và gõ lại từ vựng chính xác:"
+                },
+                {
+                    "type": "listening_fill_blank",
+                    "user_answer": "fdsfds",
+                    "is_correct": false,
+                    "correct_answer": "artistically",
+                    "question": "Nghe và gõ lại từ vựng chính xác:"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "kim loại",
+                    "is_correct": true,
+                    "correct_answer": "kim loại",
+                    "question": "Nghĩa của từ \"metal\" là gì?"
+                },
+                {
+                    "type": "listening_fill_blank",
+                    "user_answer": "infact",
+                    "is_correct": false,
+                    "correct_answer": "effect",
+                    "question": "Nghe và gõ lại từ vựng chính xác:"
+                },
+                {
+                    "type": "listening_fill_blank",
+                    "user_answer": "realte",
+                    "is_correct": false,
+                    "correct_answer": "relate",
+                    "question": "Nghe và gõ lại từ vựng chính xác:"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "investment",
+                    "is_correct": true,
+                    "correct_answer": "investment",
+                    "question": "Từ nào có nghĩa là \"sự đầu tư\"?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "chuyên nghiệp",
+                    "is_correct": true,
+                    "correct_answer": "chuyên nghiệp",
+                    "question": "Nghĩa của từ \"professional\" là gì?"
+                },
+                {
+                    "type": "listening_fill_blank",
+                    "user_answer": "hfds",
+                    "is_correct": false,
+                    "correct_answer": "publication",
+                    "question": "Nghe và gõ lại từ vựng chính xác:"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "anh em họ",
+                    "is_correct": true,
+                    "correct_answer": "anh em họ",
+                    "question": "Nghĩa của từ \"cousin\" là gì?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "digital",
+                    "is_correct": true,
+                    "correct_answer": "digital",
+                    "question": "Từ nào có nghĩa là \"điện tử\"?"
+                },
+                {
+                    "type": "listening_fill_blank",
+                    "user_answer": "bear",
+                    "is_correct": false,
+                    "correct_answer": "beer",
+                    "question": "Nghe và gõ lại từ vựng chính xác:"
+                },
+                {
+                    "type": "listening_fill_blank",
+                    "user_answer": "careful",
+                    "is_correct": true,
+                    "correct_answer": "careful",
+                    "question": "Nghe và gõ lại từ vựng chính xác:"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "đặc trưng",
+                    "is_correct": true,
+                    "correct_answer": "đặc trưng",
+                    "question": "Nghĩa của từ \"typical\" là gì?"
+                }
+            ],
+            "correct_answers": 15,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 0
+        },
+        "eLMJI8YSPiTz0xIxg99P": {
+            "created_at": "2026-03-14T18:06:33.266000+00:00",
+            "earned_points": 782,
+            "total_questions": 5,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Happy",
+                    "is_correct": true,
+                    "correct_answer": "Happy",
+                    "question": "How do you feel when you get a present?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "hurry",
+                    "is_correct": false,
+                    "correct_answer": "hungry",
+                    "question": "Type the missing word: I want to eat an apple because I am ___."
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "very tired",
+                    "is_correct": false,
+                    "correct_answer": "Tired",
+                    "question": "Listen to the audio and answer: How does Tom feel?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Brave",
+                    "is_correct": true,
+                    "correct_answer": "Brave",
+                    "question": "Which word describes someone who is not afraid?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "thirsty",
+                    "is_correct": true,
+                    "correct_answer": "thirsty",
+                    "question": "Type the missing word: If you drink a lot of water, you are not ___ anymore."
+                }
+            ],
+            "correct_answers": 3,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 72
+        },
+        "foTn2ZCMge3XpA7AJjQz": {
+            "created_at": "2026-03-06T15:50:07.538000+00:00",
+            "earned_points": 340,
+            "total_questions": 3,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "bright",
+                    "is_correct": true,
+                    "correct_answer": "bright",
+                    "question": "The neon lights of the cyberpunk city are extremely ___."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "no",
+                    "is_correct": false,
+                    "correct_answer": "persistent",
+                    "question": "He was very ___ in his effort to learn English. (Hint: starts with 'p' and means continuing firmly)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "no",
+                    "is_correct": false,
+                    "correct_answer": "hypnotic",
+                    "question": "Listen to the audio and type the word you hear."
+                }
+            ],
+            "correct_answers": 1,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 20
+        },
+        "gyQUNGTRdfImLysH84RW": {
+            "created_at": "2026-03-20T07:54:42.385000+00:00",
+            "earned_points": 0,
+            "total_questions": 3,
+            "quiz_details": [],
+            "correct_answers": 0,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 120
+        },
+        "jPpc1hG1j4zvPQA3t1gs": {
+            "created_at": "2026-03-20T10:31:24.220000+00:00",
+            "earned_points": 1850,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "c) happy",
+                    "is_correct": true,
+                    "correct_answer": "c) happy",
+                    "question": "When you receive a wonderful gift that you really wanted, how do you usually feel?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "sad",
+                    "is_correct": true,
+                    "correct_answer": "sad",
+                    "question": "My friend was very ___ when her dog got lost last night. She cried for a long time and looked truly upset. (Hint: starts with s)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "excited",
+                    "is_correct": true,
+                    "correct_answer": "excited",
+                    "question": "Listen to the word and type what you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "c) sleepy",
+                    "is_correct": true,
+                    "correct_answer": "c) sleepy",
+                    "question": "If you stay awake all night studying for an exam, you will probably feel very ___ the next day."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "prouded",
+                    "is_correct": false,
+                    "correct_answer": "proud",
+                    "question": "He was very ___ because he won the first prize in the singing competition. His family clapped loudly for him! (Hint: starts with p)"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "b) excited",
+                    "is_correct": true,
+                    "correct_answer": "b) excited",
+                    "question": "You might feel ___ if you are waiting for a very special event, like a big party or a holiday trip."
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "sketch",
+                    "is_correct": false,
+                    "correct_answer": "scared",
+                    "question": "Listen to the word and type what you hear."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "angry",
+                    "is_correct": true,
+                    "correct_answer": "angry",
+                    "question": "She was very ___ because her brother broke her favorite toy. She started shouting and her face turned red. (Hint: starts with a)"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "c) bored",
+                    "is_correct": true,
+                    "correct_answer": "c) bored",
+                    "question": "How do you feel when you have nothing interesting to do and time seems to pass very slowly?"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "feeling well",
+                    "is_correct": true,
+                    "correct_answer": "feeling well",
+                    "question": "Listen to the phrase and type what you hear."
+                }
+            ],
+            "correct_answers": 8,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 119
+        },
+        "jrnyLBJfQ230WJ2M6Zjr": {
+            "created_at": "2026-03-14T18:01:44.500000+00:00",
+            "earned_points": 820,
+            "total_questions": 5,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Hello",
+                    "is_correct": true,
+                    "correct_answer": "Hello",
+                    "question": "Choose the correct greeting: When you meet someone new, you say..."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "head",
+                    "is_correct": false,
+                    "correct_answer": "nose",
+                    "question": "Type the missing word: I have one ___ and two ears."
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "three",
+                    "is_correct": true,
+                    "correct_answer": "Three",
+                    "question": "Listen to the audio and answer: How many cats are there?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "under",
+                    "is_correct": false,
+                    "correct_answer": "on",
+                    "question": "Choose the correct word: The ball is ___ the table."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "is",
+                    "is_correct": true,
+                    "correct_answer": "is",
+                    "question": "Type the missing word: My name ___ John."
+                }
+            ],
+            "correct_answers": 3,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 54
+        },
+        "mIwYntXw33qiCnbdQO4Q": {
+            "created_at": "2026-03-20T07:51:36.056000+00:00",
+            "earned_points": 0,
+            "total_questions": 3,
+            "quiz_details": [],
+            "correct_answers": 0,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 120
+        },
+        "qh_001": {
+            "created_at": "2026-03-24T07:27:34.624000+00:00",
+            "earned_points": 0,
+            "total_questions": 0,
+            "quiz_details": [
+                ""
+            ],
+            "correct_answers": 0,
+            "user_id": "",
+            "time_taken": 0,
+            "history_id": ""
+        },
+        "thIgPnQL8sJy61gfixS2": {
+            "created_at": "2026-03-21T15:56:44.053000+00:00",
+            "earned_points": 1886,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Hot",
+                    "is_correct": true,
+                    "correct_answer": "Hot",
+                    "question": "What is the opposite of 'Cold'?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "Coffee",
+                    "is_correct": true,
+                    "correct_answer": "Coffee",
+                    "question": "What do you drink in the morning?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "thirsty",
+                    "is_correct": false,
+                    "correct_answer": "hungry",
+                    "question": "I am very ___. I want to eat a pizza."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "In a hotel",
+                    "is_correct": true,
+                    "correct_answer": "In a hotel",
+                    "question": "Where do you sleep when you travel?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "is",
+                    "is_correct": false,
+                    "correct_answer": "am",
+                    "question": "I ___ a student."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "cooks",
+                    "is_correct": true,
+                    "correct_answer": "cooks",
+                    "question": "My mother usually ___ dinner at 7 PM."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "uncle",
+                    "is_correct": true,
+                    "correct_answer": "uncle",
+                    "question": "My mother's brother is my ___."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "we",
+                    "is_correct": false,
+                    "correct_answer": "they",
+                    "question": "Are they your parents? - Yes, ___ are."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "I eat breakfast.",
+                    "is_correct": true,
+                    "correct_answer": "I eat breakfast.",
+                    "question": "What do you usually do in the morning?"
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "At the hospital",
+                    "is_correct": false,
+                    "correct_answer": "At the supermarket",
+                    "question": "Where do you buy food?"
+                }
+            ],
+            "correct_answers": 6,
+            "user_id": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "time_taken": 22
+        },
+        "vyfjC9Cm9zpKPJyp4DfE": {
+            "created_at": "2026-05-09T23:37:49.257000+00:00",
+            "earned_points": 60,
+            "total_questions": 10,
+            "quiz_details": [
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "in",
+                    "is_correct": true,
+                    "correct_answer": "in",
+                    "question": "What do you usually do ___ the morning before going to work?"
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "person",
+                    "is_correct": true,
+                    "correct_answer": "person",
+                    "question": "My neighbor is a very good ___. He always helps people in our community and is very kind to everyone. (Hint: starts with p)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "twelve",
+                    "is_correct": false,
+                    "correct_answer": "12",
+                    "question": "Listen and type the number you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "read",
+                    "is_correct": true,
+                    "correct_answer": "read",
+                    "question": "Sarah loves to ___ books in her free time. She often goes to the library."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "s",
+                    "is_correct": false,
+                    "correct_answer": "shabby",
+                    "question": "The old house on the corner looks very ___. It has broken windows and no paint on the walls. (Hint: starts with s)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "sss",
+                    "is_correct": false,
+                    "correct_answer": "Jump",
+                    "question": "Listen and type the action word you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "tea",
+                    "is_correct": true,
+                    "correct_answer": "tea",
+                    "question": "I don't like coffee; I prefer ___."
+                },
+                {
+                    "type": "fill_blank",
+                    "user_answer": "mart",
+                    "is_correct": false,
+                    "correct_answer": "market",
+                    "question": "Every Saturday, I go to the ___ to buy fresh fruits and vegetables for the week. (Hint: starts with m)"
+                },
+                {
+                    "type": "listening",
+                    "user_answer": "green",
+                    "is_correct": true,
+                    "correct_answer": "Green",
+                    "question": "Listen and type the color you hear."
+                },
+                {
+                    "type": "multiple_choice",
+                    "user_answer": "by",
+                    "is_correct": true,
+                    "correct_answer": "by",
+                    "question": "We usually go to the beach ___ car because it's faster."
+                }
+            ],
+            "correct_answers": 6,
+            "user_id": "xRgQgO8LVtPYBcjX9L93oVRJwqh2",
+            "time_taken": 67
+        }
+    },
+    "syllabus": {},
+    "users": {
+        "0U9vZnJ4GiQW3Vln8qxPEPl0dl82": {
+            "last_ai_usage_date": "",
+            "uid": "0U9vZnJ4GiQW3Vln8qxPEPl0dl82",
+            "has_done_placement_test": true,
+            "created_at": "2026-05-09T08:19:31.017000+00:00",
+            "words_mastered": 0,
+            "accuracy_rate": 0,
+            "total_score": 0,
+            "full_name": "Kim Hương",
+            "is_vip": false,
+            "unlocked_frames": [
+                "default"
+            ],
+            "streak": 0,
+            "last_popup_date": "2026-05-09",
+            "current_cefr_level": "A2",
+            "xu_coin": 50,
+            "ai_usage_count": 0,
+            "extra_ai_quota": 0,
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=0U9vZnJ4GiQW3Vln8qxPEPl0dl82",
+            "daily_quests": {
+                "last_update": "2026-05-09",
+                "quizzes_taken": 0,
+                "words_learned": 1,
+                "words_reward_claimed": false,
+                "quizzes_reward_claimed": false
+            },
+            "total_quizzes": 0,
+            "email": "kimhuong@gmail.com",
+            "equipped_frame": "default",
+            "hobbies": []
+        },
+        "2W0BEtLci4Zuwdb047Flo7Tv1MD2": {
+            "created_at": "2026-04-26T06:49:58.783000+00:00",
+            "uid": "2W0BEtLci4Zuwdb047Flo7Tv1MD2",
+            "has_done_placement_test": true,
+            "words_mastered": 0,
+            "accuracy_rate": 0,
+            "full_name": "Nguyễn văn a",
+            "total_score": 0,
+            "xp": 0,
+            "last_popup_date": "2026-04-26",
+            "streak": 0,
+            "daily_points": 0,
+            "current_cefr_level": "B2",
+            "daily_quest_completed": false,
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=2W0BEtLci4Zuwdb047Flo7Tv1MD2",
+            "daily_quests": {
+                "last_update": "2026-04-26",
+                "quizzes_taken": 0,
+                "words_learned": 0,
+                "words_reward_claimed": false,
+                "quizzes_reward_claimed": false
+            },
+            "total_quizzes": 0,
+            "email": "nguyenvana@gmail.com",
+            "hobbies": []
+        },
+        "EPZTBP9lAUeqLqXsYA0mmskkVIQ2": {
+            "created_at": "2026-04-26T06:33:38.124000+00:00",
+            "uid": "EPZTBP9lAUeqLqXsYA0mmskkVIQ2",
+            "has_done_placement_test": true,
+            "words_mastered": 0,
+            "accuracy_rate": 0,
+            "full_name": "Như Quỳnh",
+            "total_score": 0,
+            "xp": 0,
+            "last_popup_date": "2026-04-26",
+            "streak": 0,
+            "daily_points": 0,
+            "current_cefr_level": "B2",
+            "daily_quest_completed": false,
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=EPZTBP9lAUeqLqXsYA0mmskkVIQ2",
+            "daily_quests": {
+                "last_update": "2026-04-26",
+                "quizzes_taken": 0,
+                "words_learned": 5,
+                "words_reward_claimed": false,
+                "quizzes_reward_claimed": false
+            },
+            "total_quizzes": 0,
+            "email": "nhuquynh1@gmail.com",
+            "hobbies": []
+        },
+        "EXpuupDErfM9zlPZrNxyG5mBRDK2": {
+            "last_ai_usage_date": "",
+            "uid": "EXpuupDErfM9zlPZrNxyG5mBRDK2",
+            "has_done_placement_test": true,
+            "created_at": "2026-05-09T05:41:09.708000+00:00",
+            "words_mastered": 0,
+            "accuracy_rate": 0,
+            "full_name": "Nhu Quynh",
+            "total_score": 0,
+            "is_vip": true,
+            "last_popup_date": "2026-05-09",
+            "streak": 0,
+            "unlocked_frames": [
+                "default"
+            ],
+            "current_cefr_level": "A2",
+            "xu_coin": 50,
+            "ai_usage_count": 0,
+            "extra_ai_quota": 0,
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=EXpuupDErfM9zlPZrNxyG5mBRDK2",
+            "daily_quests": {
+                "last_update": "2026-05-09",
+                "quizzes_taken": 0,
+                "words_learned": 5,
+                "words_reward_claimed": false,
+                "quizzes_reward_claimed": false
+            },
+            "total_quizzes": 0,
+            "email": "nguyendangnhuquynh9a66@gmail.com",
+            "vip_expire_date": "2026-06-08T05:42:57.739000+00:00",
+            "equipped_frame": "default",
+            "hobbies": []
+        },
+        "G0b99qsIQmOSqrGGdfy0ENFeuBa2": {
+            "current_cefr_level": "",
+            "uid": "G0b99qsIQmOSqrGGdfy0ENFeuBa2",
+            "created_at": "2026-03-05T06:42:31.203000+00:00",
+            "weaknesses": [],
+            "daily_quest_completed": false,
+            "full_name": "Như Quỳnh",
+            "email": "nhuquynh@gmail.com",
+            "daily_points": 0,
+            "hobbies": [],
+            "streak": 0
+        },
+        "GJBHQONhAaQiOEpkUAgY8wnj9EL2": {
+            "created_at": "2026-03-05T07:45:56.648000+00:00",
+            "uid": "GJBHQONhAaQiOEpkUAgY8wnj9EL2",
+            "owned_title": [
+                "Grammar Hacker",
+                "Vocab Master"
+            ],
+            "interests": [
+                "Technology",
+                "Sports",
+                "Music"
+            ],
+            "last_popup_date": "2026-05-10",
+            "last_learning_date": "2026-05-09",
+            "daily_points": 0,
+            "unlocked_frames": [
+                "rainbow_unicorn"
+            ],
+            "is_vip": true,
+            "equipped_title": "Vocab Master",
+            "xu_coin": 2500,
+            "module_progress": {
+                "B1": 2
+            },
+            "custom_topics": [
+                "IELTS Reading",
+                "Writing"
+            ],
+            "vip_expire_date": "2026-06-08T05:52:19.378000+00:00",
+            "total_quizzes": 30,
+            "equipped_border": "cyber_pink",
+            "unlocked_badges": [
+                "vocab_50",
+                "night_owl"
+            ],
+            "owned_border": [
+                "gold_legend",
+                "neon_blue",
+                "cyber_pink"
+            ],
+            "words_mastered": 100,
+            "accuracy_rate": 47.61111111111111,
+            "full_name": "Đặng Quỳnh",
+            "total_score": 13667,
+            "xp": 200,
+            "history_accuracy": [
+                10,
+                30,
+                75,
+                70,
+                30,
+                10,
+                0
+            ],
+            "streak": 1,
+            "ai_quota": {
+                "remaining": 6,
+                "last_date": "2026-05-10"
+            },
+            "current_cefr_level": "B1",
+            "daily_quest_completed": false,
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=Leo",
+            "daily_quests": {
+                "last_update": "2026-05-10",
+                "quizzes_taken": 0,
+                "words_learned": 0,
+                "words_reward_claimed": false,
+                "quizzes_reward_claimed": false
+            },
+            "email": "dangquynh@gmail.com",
+            "equipped_frame": "rainbow_unicorn",
+            "hobbies": [
+                "Technology",
+                "Sports",
+                "Music"
+            ]
+        },
+        "Iurq8DX4hdPyqPxoENAYFqJn1xx2": {
+            "created_at": "2026-05-09T23:44:07.635000+00:00",
+            "uid": "Iurq8DX4hdPyqPxoENAYFqJn1xx2",
+            "has_done_placement_test": true,
+            "interests": [
+                "Music",
+                "Cooking",
+                "Art"
+            ],
+            "last_popup_date": "2026-05-10",
+            "last_learning_date": "2026-05-10",
+            "unlocked_frames": [
+                "default",
+                "blood_dragon"
+            ],
+            "is_vip": true,
+            "xu_coin": 100,
+            "module_progress": {
+                "B2": 3
+            },
+            "ai_usage_count": 0,
+            "custom_topics": [
+                "abc",
+                "xyz"
+            ],
+            "vip_expire_date": "2027-06-08T23:47:34.226000+00:00",
+            "total_quizzes": 1,
+            "last_ai_usage_date": "",
+            "ai_quota": {
+                "remaining": 8,
+                "last_date": "2026-05-10"
+            },
+            "words_mastered": 9,
+            "accuracy_rate": 90,
+            "full_name": "Như Quỳnh",
+            "total_score": 90,
+            "xp": 100,
+            "history_accuracy": [
+                90
+            ],
+            "streak": 1,
+            "current_cefr_level": "B2",
+            "extra_ai_quota": 0,
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=Oliver",
+            "daily_quests": {
+                "last_update": "2026-05-10",
+                "quizzes_taken": 1,
+                "words_learned": 12,
+                "words_reward_claimed": false,
+                "quizzes_reward_claimed": false
+            },
+            "email": "blueskyofme10@gmail.com",
+            "equipped_frame": "blood_dragon",
+            "hobbies": []
+        },
+        "QV1VshXzvXWvUh8ePtEMvCns8mD2": {
+            "created_at": "2026-04-27T06:07:49.772000+00:00",
+            "uid": "QV1VshXzvXWvUh8ePtEMvCns8mD2",
+            "has_done_placement_test": true,
+            "words_mastered": 0,
+            "accuracy_rate": 0,
+            "full_name": "Kim Hồng",
+            "total_score": 0,
+            "last_popup_date": "2026-04-27",
+            "daily_points": 0,
+            "streak": 0,
+            "current_cefr_level": "B2",
+            "custom_topics": [
+                "abc"
+            ],
+            "daily_quest_completed": false,
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=QV1VshXzvXWvUh8ePtEMvCns8mD2",
+            "daily_quests": {
+                "last_update": "2026-04-27",
+                "quizzes_taken": 0,
+                "words_learned": 5,
+                "words_reward_claimed": false,
+                "quizzes_reward_claimed": false
+            },
+            "total_quizzes": 0,
+            "email": "kimhong@gmail.com",
+            "hobbies": []
+        },
+        "SdhqgyDYd3WTReuP3a3rM5pxptf1": {
+            "created_at": "2026-03-15T07:42:30.359000+00:00",
+            "uid": "SdhqgyDYd3WTReuP3a3rM5pxptf1",
+            "words_mastered": 0,
+            "accuracy_rate": 0,
+            "full_name": "Như Quỳnh",
+            "total_score": 0,
+            "last_popup_date": "2026-03-15",
+            "daily_points": 0,
+            "streak": 0,
+            "current_cefr_level": "A1",
+            "daily_quest_completed": false,
+            "daily_quests": {
+                "last_update": "2026-03-15",
+                "quizzes_taken": 0,
+                "words_learned": 0
+            },
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=SdhqgyDYd3WTReuP3a3rM5pxptf1",
+            "total_quizzes": 0,
+            "email": "ndnq@gmail.com",
+            "hobbies": []
+        },
+        "SsKiDIsqFTTocB34d6RMG1kwU3H3": {
+            "last_ai_usage_date": "",
+            "uid": "SsKiDIsqFTTocB34d6RMG1kwU3H3",
+            "has_done_placement_test": true,
+            "created_at": "2026-05-10T06:18:41.278000+00:00",
+            "words_mastered": 0,
+            "accuracy_rate": 0,
+            "total_score": 0,
+            "full_name": "Pink",
+            "is_vip": false,
+            "unlocked_frames": [
+                "default"
+            ],
+            "streak": 0,
+            "last_popup_date": "2026-05-10",
+            "current_cefr_level": "B1",
+            "xu_coin": 50,
+            "ai_usage_count": 0,
+            "extra_ai_quota": 0,
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=SsKiDIsqFTTocB34d6RMG1kwU3H3",
+            "daily_quests": {
+                "last_update": "2026-05-10",
+                "quizzes_taken": 0,
+                "words_learned": 0,
+                "words_reward_claimed": false,
+                "quizzes_reward_claimed": false
+            },
+            "total_quizzes": 0,
+            "email": "kimhong290704@gmail.com",
+            "equipped_frame": "default",
+            "hobbies": []
+        },
+        "ZZbPuOZJJlUadyqRv2So2ZCn1Gt2": {
+            "created_at": "2026-04-27T08:14:19.467000+00:00",
+            "uid": "ZZbPuOZJJlUadyqRv2So2ZCn1Gt2",
+            "has_done_placement_test": true,
+            "words_mastered": 5,
+            "last_learning_date": "2026-04-27",
+            "full_name": "Nguyen Van B",
+            "total_score": 1266,
+            "accuracy_rate": 50,
+            "history_accuracy": [
+                50
+            ],
+            "streak": 0,
+            "last_popup_date": "2026-04-27",
+            "current_cefr_level": "B1",
+            "daily_points": 0,
+            "daily_quest_completed": false,
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=ZZbPuOZJJlUadyqRv2So2ZCn1Gt2",
+            "daily_quests": {
+                "last_update": "2026-04-27",
+                "quizzes_taken": 1,
+                "words_learned": 5,
+                "words_reward_claimed": false,
+                "quizzes_reward_claimed": false
+            },
+            "total_quizzes": 1,
+            "email": "nguyenvanb@gmail.com",
+            "hobbies": []
+        },
+        "aW1Bq0QGZRTvaROl0SOZl7kXa6l1": {
+            "created_at": "2026-04-26T06:41:27.740000+00:00",
+            "uid": "aW1Bq0QGZRTvaROl0SOZl7kXa6l1",
+            "has_done_placement_test": true,
+            "words_mastered": 0,
+            "accuracy_rate": 0,
+            "full_name": "Quỳnh Nguyễn",
+            "total_score": 0,
+            "xp": 0,
+            "last_popup_date": "2026-04-26",
+            "streak": 0,
+            "daily_points": 0,
+            "current_cefr_level": "B2",
+            "daily_quest_completed": false,
+            "avatar_url": "https://api.dicebear.com/7.x/bottts/png?seed=aW1Bq0QGZRTvaROl0SOZl7kXa6l1",
+            "daily_quests": {
+                "last_update": "2026-04-26",
+                "quizzes_taken": 0,
+                "words_learned": 0,
+                "words_reward_claimed": false,
+                "quizzes_reward_claimed": false
+            },
+            "total_quizzes": 0,
+            "email": "quynhnguyen2004@gmail.com",
+            "hobbies": []
+        },
+        "uid": {
+            "created_at": "2026-03-05T05:38:34.996000+00:00",
+            "uid": "",
+            "last_ai_usage_date": "",
+            "words_mastered": 0,
+            "fullname": "",
+            "total_score": 0,
+            "accuracy_rate": 0,
+            "is_vip": false,
+            "history_accuracy": [
+                0
+            ],
+            "streak": 0,
+            "daily_points": 0,
+            "current_cefr_level": "",
+            "xu_coin": 0,
+            "unlocked_frames": [
+                ""
+            ],
+            "ai_usage_count": 0,
+            "extra_ai_quota": 0,
+            "weaknesses": [
+                ""
+            ],
+            "daily_quest_completed": false,
+            "avatar_url": "",
+            "daily_quests": {
+                "last_update": "",
+                "quizzes_taken": 0,
+                "words_learned": 0
+            },
+            "total_quizzes": 0,
+            "email": "",
+            "equipped_frame": "",
+            "hobbies": [
+                ""
+            ],
+            "badges": [
+                ""
+            ]
+        }
+    }
+}
