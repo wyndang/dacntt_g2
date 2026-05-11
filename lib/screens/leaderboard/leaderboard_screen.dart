@@ -146,36 +146,23 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
   Widget _buildPodiumItem(Map<String, dynamic> data, int rank, Color medalColor, double size) {
     bool isMe = data['uid'] == _currentUserId;
     String avatarUrl = data['avatar_url'] ?? '';
-    String title = data['title'] ?? 'Novice'; // Lấy thêm Title Giai đoạn 3
+    String title = data['title'] ?? 'Novice';
+    // Lấy tên khung đang dùng, nếu không có gán 'default'
+    String equippedFrame = data['equipped_frame'] ?? 'default';
 
     return Column(
       children: [
         Stack(
           alignment: Alignment.topRight,
           children: [
-            Container(
-              width: size,
-              height: size,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                border: Border.all(color: isMe ? const Color(0xFFFF9100) : medalColor, width: isMe ? 4 : 3),
-                boxShadow: [
-                  BoxShadow(
-                      color: (isMe ? const Color(0xFFFF9100) : medalColor).withOpacity(isMe ? 0.6 : 0.3),
-                      blurRadius: isMe ? 25 : 15
-                  )
-                ],
-              ),
-              child: CircleAvatar(
-                backgroundColor: const Color(0xFF1E1E1E),
-                backgroundImage: avatarUrl.isNotEmpty ? NetworkImage(avatarUrl) : null,
-                child: avatarUrl.isEmpty ? const Icon(Icons.person, color: Colors.white, size: 40) : null,
-              ),
-            ),
+            // Gọi hàm vẽ Avatar lấp lánh vừa tạo
+            _buildAvatarWithBorder(avatarUrl, equippedFrame, size, isMe),
+
+            // Huy hiệu thứ hạng nhỏ đính kèm
             CircleAvatar(
-              radius: 14,
+              radius: size * 0.16,
               backgroundColor: isMe ? const Color(0xFFFF9100) : medalColor,
-              child: Text('$rank', style: const TextStyle(color: Colors.black, fontWeight: FontWeight.bold)),
+              child: Text('$rank', style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold, fontSize: size * 0.16)),
             ),
           ],
         ),
@@ -184,7 +171,6 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
           (data['full_name'] ?? 'Unknown') + (isMe ? ' (You)' : ''),
           style: TextStyle(color: isMe ? const Color(0xFFFF9100) : Colors.white, fontWeight: FontWeight.bold),
         ),
-        // HIỂN THỊ TITLE VÀ XP THAY VÌ SCORE
         Text(title, style: const TextStyle(color: Colors.white54, fontSize: 11, fontStyle: FontStyle.italic)),
         Text(
           '${data['xp'] ?? 0} XP',
@@ -197,7 +183,9 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
   Widget _buildUserTile(int rank, Map<String, dynamic> data) {
     bool isMe = data['uid'] == _currentUserId;
     String avatarUrl = data['avatar_url'] ?? '';
-    String title = data['title'] ?? 'Novice'; // Lấy Title
+    String title = data['title'] ?? 'Novice';
+    // Lấy thông tin viền
+    String equippedFrame = data['equipped_frame'] ?? 'default';
 
     return Container(
       margin: const EdgeInsets.only(bottom: 12),
@@ -217,11 +205,10 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
             width: 30,
             child: Text('$rank', style: TextStyle(color: isMe ? const Color(0xFFFF9100) : Colors.white54, fontWeight: FontWeight.bold)),
           ),
-          CircleAvatar(
-            backgroundColor: isMe ? const Color(0xFFFF9100).withOpacity(0.2) : Colors.white10,
-            backgroundImage: avatarUrl.isNotEmpty ? NetworkImage(avatarUrl) : null,
-            child: avatarUrl.isEmpty ? Icon(Icons.person, color: isMe ? const Color(0xFFFF9100) : Colors.white70, size: 20) : null,
-          ),
+
+          // GỌI HÀM VẼ AVATAR VỚI KÍCH THƯỚC 45
+          _buildAvatarWithBorder(avatarUrl, equippedFrame, 45, isMe),
+
           const SizedBox(width: 16),
           Expanded(
             child: Column(
@@ -243,6 +230,58 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
           const SizedBox(width: 4),
           const Text('XP', style: TextStyle(color: Colors.white38, fontSize: 12)),
         ],
+      ),
+    );
+  }
+  // --- THÊM KHAI BÁO MÀU SẮC KHUNG TỪ PROFILE SANG ĐÂY ---
+  final Map<String, Color> borderColors = {
+    'default': const Color(0xFFFF007F),
+    'neon_blue': const Color(0xFF00B0FF),
+    'cyber_pink': const Color(0xFFFF007F),
+    'toxic_green': const Color(0xFF00E676),
+  };
+
+  final Map<String, Gradient> premiumBorders = {
+    'gold_legend': const LinearGradient(colors: [Color(0xFFFFD700), Color(0xFFFF8C00)], begin: Alignment.topLeft, end: Alignment.bottomRight),
+    'galaxy_deep': const LinearGradient(colors: [Color(0xFF651FFF), Color(0xFF00E5FF)], begin: Alignment.topRight, end: Alignment.bottomLeft),
+    'blood_dragon': const LinearGradient(colors: [Color(0xFFFF1744), Color(0xFFD50000)], begin: Alignment.bottomCenter, end: Alignment.topCenter),
+    'rainbow_unicorn': const SweepGradient(colors: [Colors.red, Colors.orange, Colors.yellow, Colors.green, Colors.blue, Colors.purple]),
+  };
+
+  // --- HÀM VẼ AVATAR CÙNG VIỀN ---
+  Widget _buildAvatarWithBorder(String avatarUrl, String equippedFrame, double size, bool isMe) {
+    Color? borderColor = borderColors[equippedFrame];
+    Gradient? borderGradient = premiumBorders[equippedFrame];
+
+    if (borderColor == null && borderGradient == null) {
+      borderColor = const Color(0xFFFF007F); // Mặc định nếu không tìm thấy
+    }
+
+    return Container(
+      width: size,
+      height: size,
+      padding: EdgeInsets.all(borderGradient != null ? (size * 0.05) : 0),
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        gradient: borderGradient,
+        color: const Color(0xFF1E1E1E),
+        border: borderGradient == null ? Border.all(color: borderColor!, width: size * 0.06) : null,
+        boxShadow: [
+          BoxShadow(
+            color: borderGradient != null
+                ? borderGradient.colors.first.withOpacity(isMe ? 0.6 : 0.3)
+                : borderColor!.withOpacity(isMe ? 0.6 : 0.3),
+            blurRadius: isMe ? 20 : 10,
+          )
+        ],
+      ),
+      child: Container(
+        decoration: const BoxDecoration(shape: BoxShape.circle, color: Color(0xFF151515)),
+        child: ClipOval(
+          child: avatarUrl.isNotEmpty
+              ? Image.network(avatarUrl, fit: BoxFit.cover, errorBuilder: (c, e, s) => Icon(Icons.person, size: size * 0.5, color: Colors.white54))
+              : Icon(Icons.person, size: size * 0.5, color: Colors.white54),
+        ),
       ),
     );
   }

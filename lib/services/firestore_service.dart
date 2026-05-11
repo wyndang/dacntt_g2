@@ -366,10 +366,10 @@ class FirestoreService {
     return success;
   }
 
-  // Trang bị vật phẩm (Khung Avatar hoặc Danh hiệu)
   Future<void> equipItem(String uid, String itemType, String itemId) async {
+    String fieldName = itemType == 'border' ? 'equipped_frame' : 'equipped_$itemType';
     await _db.collection('users').doc(uid).update({
-      'equipped_$itemType': itemId,
+      fieldName: itemId,
     });
   }
 
@@ -611,6 +611,7 @@ class FirestoreService {
   }
 
   // HÀM KIỂM TRA LƯỢT DÙNG AI (Chống Spam)
+  // HÀM KIỂM TRA LƯỢT DÙNG AI (Chống Spam) - FIX LỖI VIP & RESET NGÀY MỚI
   Future<bool> checkAndConsumeAiQuota(String uid) async {
     try {
       final docRef = _db.collection('users').doc(uid);
@@ -618,27 +619,47 @@ class FirestoreService {
 
       if (docSnap.exists) {
         final data = docSnap.data() as Map<String, dynamic>;
-        String todayStr = DateTime.now().toIso8601String().split('T')[0];
+        String todayStr = DateTime.now().toIso8601String().split('T')[0]; // Ngày hiện tại
 
         Map<String, dynamic> quota = data['ai_quota'] != null
             ? Map<String, dynamic>.from(data['ai_quota'])
             : {};
 
         String lastDate = quota['last_date'] ?? '';
-        int remaining = quota['remaining'] ?? 10;
+        int remaining = quota['remaining'] ?? 3;
+        bool isVip = data['is_vip'] ?? false;
+        int extraQuota = data['extra_ai_quota'] ?? 0; // Lượt mua thêm bằng xu
 
+        // Cấu hình giới hạn: VIP = 10 lần/ngày, Thường = 3 lần/ngày
+        int dailyLimit = isVip ? 10 : 3;
+
+        // KIỂM TRA 1: NẾU ĐÃ SANG NGÀY MỚI -> RESET LƯỢT
         if (lastDate != todayStr) {
           await docRef.update({
-            'ai_quota': {'last_date': todayStr, 'remaining': 9}
+            'ai_quota': {
+              'last_date': todayStr,
+              'remaining': dailyLimit - 1 // Đã dùng 1 lượt của ngày mới
+            }
           });
           return true;
-        } else {
+        }
+
+        // KIỂM TRA 2: VẪN TRONG NGÀY CŨ
+        else {
           if (remaining > 0) {
+            // Còn lượt miễn phí -> Trừ 1
             await docRef.update({
               'ai_quota': {'last_date': todayStr, 'remaining': remaining - 1}
             });
             return true;
+          } else if (extraQuota > 0) {
+            // Hết miễn phí nhưng CÒN lượt nạp thêm -> Trừ 1 lượt extra
+            await docRef.update({
+              'extra_ai_quota': extraQuota - 1
+            });
+            return true;
           } else {
+            // Hoàn toàn cạn kiệt
             return false;
           }
         }
@@ -649,7 +670,6 @@ class FirestoreService {
       return false;
     }
   }
-
   // ==========================================
   // --- BỔ SUNG GIAI ĐOẠN 3: HỆ THỐNG GAMIFICATION (XP & DANH HIỆU) ---
   // ==========================================

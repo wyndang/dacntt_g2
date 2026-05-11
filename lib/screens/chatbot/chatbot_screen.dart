@@ -49,10 +49,13 @@ class _ChatbotScreenState extends State<ChatbotScreen> {
             : {};
 
         String lastDate = quota['last_date'] ?? '';
-        int remaining = quota['remaining'] ?? 10;
+        bool isVip = data['is_vip'] ?? false;
+        int maxLimit = isVip ? 10 : 3;
+
+        int remaining = quota['remaining'] ?? maxLimit;
 
         if (lastDate != todayStr) {
-          remaining = 10;
+          remaining = maxLimit; // Reset về chuẩn VIP hoặc Thường
         }
 
         if (mounted) {

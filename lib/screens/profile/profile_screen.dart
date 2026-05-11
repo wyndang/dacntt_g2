@@ -46,7 +46,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
     'blood_moon': const Color(0xFFFF1744),
     'diamond_tier': const Color(0xFFE040FB),
   };
-
+  final Map<String, Gradient> premiumBorders = {
+    'gold_legend': const LinearGradient(colors: [Color(0xFFFFD700), Color(0xFFFF8C00)], begin: Alignment.topLeft, end: Alignment.bottomRight),
+    'galaxy_deep': const LinearGradient(colors: [Color(0xFF651FFF), Color(0xFF00E5FF)], begin: Alignment.topRight, end: Alignment.bottomLeft),
+    'blood_dragon': const LinearGradient(colors: [Color(0xFFFF1744), Color(0xFFD50000)], begin: Alignment.bottomCenter, end: Alignment.topCenter),
+    'rainbow_unicorn': const SweepGradient(colors: [Colors.red, Colors.orange, Colors.yellow, Colors.green, Colors.blue, Colors.purple]),
+  };
   final Map<String, Map<String, dynamic>> badgeDefs = {
     'streak_3': {'name': '3-Day Streak', 'icon': Icons.local_fire_department, 'color': Colors.orange},
     'streak_7': {'name': '7-Day Streak', 'icon': Icons.whatshot, 'color': Colors.redAccent},
@@ -73,7 +78,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           _selectedHobbies = List<String>.from(data['hobbies'] ?? data['interests'] ?? []);
           _avatarUrl = data['avatar_url'] ?? '';
 
-          _equippedBorder = data['equipped_border'] ?? 'default';
+          _equippedBorder = data['equipped_frame'] ?? 'default';
           _equippedTitle = data['equipped_title'] ?? 'Novice Learner';
           _unlockedBadges = data['unlocked_badges'] ?? [];
 
@@ -160,7 +165,14 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
   @override
   Widget build(BuildContext context) {
-    Color currentBorderColor = borderColors[_equippedBorder] ?? const Color(0xFFFF007F);
+    // 1. LẤY MÀU CHO KHUNG CƠ BẢN VÀ KHUNG PREMIUM
+    Color? currentBorderColor = borderColors[_equippedBorder];
+    Gradient? currentGradient = premiumBorders[_equippedBorder];
+
+    // Fallback an toàn nếu lỗi
+    if (currentBorderColor == null && currentGradient == null) {
+      currentBorderColor = const Color(0xFFFF007F);
+    }
 
     return Scaffold(
       backgroundColor: const Color(0xFF0A0A0A),
@@ -191,26 +203,46 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     child: Stack(
                       alignment: Alignment.bottomRight,
                       children: [
+                        // 2. KHUNG AVATAR ĐÃ ĐƯỢC NÂNG CẤP HỖ TRỢ GRADIENT LẤP LÁNH
                         Container(
                           width: 120, height: 120,
+                          padding: EdgeInsets.all(currentGradient != null ? 4.0 : 0),
                           decoration: BoxDecoration(
                               shape: BoxShape.circle,
-                              color: const Color(0xFF1E1E1E),
-                              border: Border.all(color: currentBorderColor, width: 3),
-                              boxShadow: [BoxShadow(color: currentBorderColor.withOpacity(0.3), blurRadius: 20)]
+                              gradient: currentGradient, // Nếu là premium sẽ có dải màu
+                              color: const Color(0xFF1E1E1E), // Nếu là cơ bản thì lấy màu nền
+                              border: currentGradient == null ? Border.all(color: currentBorderColor!, width: 3) : null,
+                              boxShadow: [
+                                BoxShadow(
+                                    color: currentGradient != null ? currentGradient.colors.first.withOpacity(0.5) : currentBorderColor!.withOpacity(0.3),
+                                    blurRadius: 20
+                                )
+                              ]
                           ),
-                          child: ClipOval(
-                              child: _avatarUrl.isNotEmpty
-                                  ? Image.network(_avatarUrl, fit: BoxFit.cover, errorBuilder: (c, e, s) => const Icon(Icons.person, size: 60, color: Colors.white54))
-                                  : const Icon(Icons.person, size: 60, color: Colors.white54)
+                          child: Container(
+                            decoration: const BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: Color(0xFF151515), // Viền đen phụ che nền
+                            ),
+                            child: ClipOval(
+                                child: _avatarUrl.isNotEmpty
+                                    ? Image.network(_avatarUrl, fit: BoxFit.cover, errorBuilder: (c, e, s) => const Icon(Icons.person, size: 60, color: Colors.white54))
+                                    : const Icon(Icons.person, size: 60, color: Colors.white54)
+                            ),
                           ),
                         ),
+
+                        // Nút chỉnh sửa Avatar cũng tự đổi màu theo khung
                         InkWell(
                           onTap: _showAvatarPicker,
                           child: Container(
                               padding: const EdgeInsets.all(10),
-                              decoration: BoxDecoration(color: const Color(0xFF151515), shape: BoxShape.circle, border: Border.all(color: currentBorderColor, width: 2)),
-                              child: Icon(Icons.edit, color: currentBorderColor, size: 20)
+                              decoration: BoxDecoration(
+                                  color: const Color(0xFF151515),
+                                  shape: BoxShape.circle,
+                                  border: Border.all(color: currentGradient != null ? currentGradient.colors.first : currentBorderColor!, width: 2)
+                              ),
+                              child: Icon(Icons.edit, color: currentGradient != null ? currentGradient.colors.first : currentBorderColor, size: 20)
                           ),
                         ),
                       ],

@@ -1,1 +1,55 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"adaptive-learning-dacntt","appId":"1:160723112646:android:fbeced4c8045996d547dc7","fileOutput":"android/app/google-services.json"}},"ios":{"default":{"projectId":"adaptive-learning-dacntt","appId":"1:160723112646:ios:1bf094409b2c145f547dc7","uploadDebugSymbols":false,"fileOutput":"ios/Runner/GoogleService-Info.plist"}},"macos":{"default":{"projectId":"adaptive-learning-dacntt","appId":"1:160723112646:ios:1bf094409b2c145f547dc7","uploadDebugSymbols":false,"fileOutput":"macos/Runner/GoogleService-Info.plist"}},"dart":{"lib/firebase_options.dart":{"projectId":"adaptive-learning-dacntt","configurations":{"android":"1:160723112646:android:fbeced4c8045996d547dc7","ios":"1:160723112646:ios:1bf094409b2c145f547dc7","macos":"1:160723112646:ios:1bf094409b2c145f547dc7","web":"1:160723112646:web:504a2ae2eb297fba547dc7","windows":"1:160723112646:web:c7e71853e475da01547dc7"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "adaptive-learning-dacntt",
+          "appId": "1:160723112646:android:fbeced4c8045996d547dc7",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "adaptive-learning-dacntt",
+          "appId": "1:160723112646:ios:1bf094409b2c145f547dc7",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "adaptive-learning-dacntt",
+          "appId": "1:160723112646:ios:1bf094409b2c145f547dc7",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "adaptive-learning-dacntt",
+          "configurations": {
+            "android": "1:160723112646:android:fbeced4c8045996d547dc7",
+            "ios": "1:160723112646:ios:1bf094409b2c145f547dc7",
+            "macos": "1:160723112646:ios:1bf094409b2c145f547dc7",
+            "web": "1:160723112646:web:504a2ae2eb297fba547dc7",
+            "windows": "1:160723112646:web:c7e71853e475da01547dc7"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

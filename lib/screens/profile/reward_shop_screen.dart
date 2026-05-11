@@ -180,8 +180,11 @@ class _RewardShopScreenState extends State<RewardShopScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFF0A0A0A),
-      drawer: const AppDrawer(),
       appBar: AppBar(
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back, color: Colors.white),
+          onPressed: () => Navigator.pop(context),
+        ),
         title: const Text('REWARD SHOP', style: TextStyle(fontWeight: FontWeight.bold, letterSpacing: 1.5, color: Color(0xFFFFD700))),
         backgroundColor: const Color(0xFF151515),
       ),
@@ -326,7 +329,8 @@ class _RewardShopScreenState extends State<RewardShopScreen> {
               ],
             )
           else
-            Text(isEquipped ? "ĐANG DÙNG" : "ĐÃ SỞ HỮU", style: const TextStyle(color: Color(0xFFFFD700), fontWeight: FontWeight.bold, fontSize: 12)),
+          // Sửa "ĐANG DÙNG" và "ĐÃ SỞ HỮU" thành tiếng Anh
+            Text(isEquipped ? "EQUIPPED" : "OWNED", style: const TextStyle(color: Color(0xFFFFD700), fontWeight: FontWeight.bold, fontSize: 12)),
 
           const SizedBox(height: 12),
           ElevatedButton(
@@ -337,7 +341,8 @@ class _RewardShopScreenState extends State<RewardShopScreen> {
             ),
             onPressed: isEquipped ? null : () => _handlePurchase('border', item),
             child: Text(
-              isOwned ? (isEquipped ? "ĐANG DÙNG" : "TRANG BỊ") : "MUA XU",
+              // Sửa "ĐANG DÙNG", "TRANG BỊ", "MUA XU" thành tiếng Anh
+              isOwned ? (isEquipped ? "EQUIPPED" : "EQUIP") : "BUY",
               style: TextStyle(color: isOwned ? (isEquipped ? const Color(0xFFFFD700) : Colors.white) : Colors.black, fontWeight: FontWeight.bold, fontSize: 12),
             ),
           )

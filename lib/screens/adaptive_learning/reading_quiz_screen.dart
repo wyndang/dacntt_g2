@@ -6,7 +6,9 @@ import '../../services/firestore_service.dart';
 import 'reading_topic_screen.dart';
 import '../dashboard/dashboard_screen.dart';
 import '../../widgets/neon_toast.dart';
-
+import 'dart:convert';
+import 'package:http/http.dart' as http;
+import 'package:flutter/foundation.dart' show kIsWeb; // Để lấy IP cho Web
 class ReadingQuizScreen extends StatefulWidget {
   final Map<String, dynamic> readingData;
   const ReadingQuizScreen({super.key, required this.readingData});
@@ -330,8 +332,7 @@ class _ReadingQuizScreenState extends State<ReadingQuizScreen> {
   }
 
   // ====================================================================
-  // TÍNH NĂNG ASK AI WHY (CHỈ DÀNH CHO VIP)
-  // ====================================================================
+  // TÍNH NĂNG ASK AI WHY (DÀNH CHO VIP) ĐÃ ĐƯỢC KẾT NỐI API
   Future<void> _handleAskAiWhy(Map<String, dynamic> q) async {
     final uid = FirebaseAuth.instance.currentUser?.uid;
     if (uid == null) return;
@@ -339,6 +340,7 @@ class _ReadingQuizScreenState extends State<ReadingQuizScreen> {
     final doc = await FirebaseFirestore.instance.collection('users').doc(uid).get();
     bool isVip = doc.data()?['is_vip'] ?? false;
 
+    // KHI CHƯA LÀ VIP -> Hiển thị bảng nâng cấp
     if (!isVip) {
       if (mounted) {
         showDialog(
@@ -389,27 +391,83 @@ class _ReadingQuizScreenState extends State<ReadingQuizScreen> {
       return;
     }
 
-    if (mounted) {
-      showDialog(
-        context: context,
-        builder: (ctx) => AlertDialog(
-          backgroundColor: const Color(0xFF1A1A2E),
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: const BorderSide(color: Color(0xFFD500F9))),
-          title: const Text("🤖 AI Tutor Explanation", style: TextStyle(color: Colors.white)),
-          content: SingleChildScrollView(
-            child: Text(
-              "Based on the passage:\n\n'${widget.readingData['content'].toString().substring(0, 100)}...'\n\nThe correct answer is '${q['correct_answer']}' because of [AI Analysis goes here - Connect to your Chatbot logic!]",
-              style: const TextStyle(color: Colors.white70),
-            ),
-          ),
-          actions: [
-            TextButton(onPressed: () => Navigator.pop(ctx), child: const Text("Understood", style: TextStyle(color: Color(0xFFD500F9))))
+    // KHI ĐÃ LÀ VIP -> Gọi API AI để giải thích
+
+    // 1. Hiển thị Dialog Loading (Đang suy nghĩ...)
+    showDialog(
+      context: context,
+      barrierDismissible: false, // Không cho tắt khi đang load
+      builder: (ctx) => const AlertDialog(
+        backgroundColor: Color(0xFF1A1A2E),
+        content: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            CircularProgressIndicator(color: Color(0xFFD500F9)),
+            SizedBox(width: 20),
+            Text("AI đang phân tích...", style: TextStyle(color: Colors.white)),
           ],
         ),
-      );
+      ),
+    );
+
+    // 2. Gửi request lên Backend
+    try {
+      final String serverIp = kIsWeb ? '127.0.0.1' : '10.0.2.2';
+      final response = await http.post(
+        Uri.parse('http://$serverIp:8000/quiz/explain'),
+        headers: {'Content-Type': 'application/json'},
+        body: jsonEncode({
+          'type': 'Reading Comprehension',
+          // Lồng đoạn văn vào câu hỏi để AI hiểu bối cảnh
+          'question': "Based on the passage: '${widget.readingData['content'].toString().substring(0, 150)}...' \nQuestion: ${q['question']}",
+          // Đáp án người dùng chọn (Nếu null thì mặc định là 'Không chọn')
+          'user_answer': _userAnswers[widget.readingData['questions'].indexOf(q)] ?? 'Không chọn',          'correct_answer': q['correct_answer'] ?? '',
+        }),
+      ).timeout(const Duration(seconds: 30));
+
+      if (mounted) Navigator.pop(context); // Đóng hộp thoại Loading
+
+      if (response.statusCode == 200) {
+        final resData = jsonDecode(utf8.decode(response.bodyBytes));
+        String aiExplanation = resData['explanation'] ?? "Không có lời giải thích.";
+
+        // 3. Hiển thị kết quả phân tích
+        if (mounted) {
+          showDialog(
+            context: context,
+            builder: (ctx) => AlertDialog(
+              backgroundColor: const Color(0xFF1A1A2E),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: const BorderSide(color: Color(0xFFD500F9), width: 2)),
+              title: const Row(
+                children: [
+                  Icon(Icons.auto_awesome, color: Color(0xFFD500F9)),
+                  SizedBox(width: 8),
+                  Text("AI Tutor Phân Tích", style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 18)),
+                ],
+              ),
+              content: SingleChildScrollView(
+                child: Text(
+                  aiExplanation,
+                  style: const TextStyle(color: Colors.white70, height: 1.5),
+                ),
+              ),
+              actions: [
+                TextButton(
+                    onPressed: () => Navigator.pop(ctx),
+                    child: const Text("Đã hiểu", style: TextStyle(color: Color(0xFFD500F9), fontWeight: FontWeight.bold))
+                )
+              ],
+            ),
+          );
+        }
+      } else {
+        if (mounted) showNeonToast(context, 'Lỗi kết nối AI: ${response.statusCode}', isSuccess: false);
+      }
+    } catch (e) {
+      if (mounted) Navigator.pop(context); // Đóng Loading nếu lỗi
+      if (mounted) showNeonToast(context, 'Lỗi Server hoặc Timeout!', isSuccess: false);
     }
   }
-
   Widget _buildQuestionsArea() {
     return ListView.builder(
       padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
